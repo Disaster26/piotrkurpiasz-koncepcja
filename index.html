@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Piotr Kurpiasz | Joga, oddech i coaching we Wrocławiu i online</title>
+<meta name="description" content="Joga ashtanga we Wrocławiu i online, techniki oddechowe, coaching i corporate wellbeing. Wyjazdy i warsztaty z Piotrem Kurpiaszem. Everyday Resilience.">
+<meta name="theme-color" content="#1D1D1B">
+<link rel="preload" href="fonts/fraunces-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" media="(min-aspect-ratio:1/1)" href="img/hero-1920.webp" imagesrcset="img/hero-640.webp 640w, img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(max-aspect-ratio:1/1)" href="img/hero-m-853.webp" imagesrcset="img/hero-m-560.webp 560w, img/hero-m-853.webp 853w" imagesizes="100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Fraunces";font-weight:300 800;font-display:swap;src:url(fonts/fraunces-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Fraunces";font-weight:300 800;font-display:swap;src:url(fonts/fraunces-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:Jost;font-weight:300 700;font-display:swap;src:url(fonts/jost-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2026,U+20AC}
+@font-face{font-family:Jost;font-weight:300 700;font-display:swap;src:url(fonts/jost-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--ink:#1D1D1B;--ter:#CA7F6A;--ter-d:#A3553F;--gray:#F1F2F3;--line:#E2E4E6;--muted:#55595C;--w:1240px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.65 Jost,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.12;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,50px)}
+h3{font-size:clamp(22px,2.2vw,27px)}
+p{margin:0 0 1em}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+section{scroll-margin-top:64px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* rytm oddechu: piec kropek, wypelniona = kolejny krok */
+.rytm{display:flex;gap:9px;align-items:center;margin:0 0 22px}
+.rytm i{width:8px;height:8px;border-radius:50%;border:1.5px solid currentColor;opacity:.55}
+.rytm i.on{background:var(--ter);border-color:var(--ter);opacity:1;width:10px;height:10px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;font:500 16px/1 Jost,sans-serif;text-decoration:none;border:1.5px solid transparent;transition:background .2s,color .2s,border-color .2s;border-radius:2px}
+.btn-t{background:var(--ter-d);color:#fff}
+.btn-t:hover{background:#8C4633}
+.btn-o{border-color:currentColor}
+.btn-o:hover{background:#fff;color:var(--ink);border-color:#fff}
+
+/* naglowek */
+.top{position:fixed;inset:0 0 auto;z-index:50;color:#fff;transition:background .25s,color .25s,box-shadow .25s}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;max-width:1400px}
+.top.solid{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.top:not(.solid) .logo .cls-2,.panel .logo .cls-2,.stopka .logo .cls-2{fill:#F0B8A6}
+.logo{display:block;width:230px;color:inherit}
+.logo svg{display:block;width:100%;height:auto}
+.logo .cls-1{fill:currentColor}.logo .cls-2{fill:var(--ter)}
+.nav{display:flex;gap:26px;align-items:center}
+.nav a{text-decoration:none;font-size:15.5px;font-weight:500;position:relative;padding:6px 0}
+.nav a.akt::after{content:"";position:absolute;left:50%;bottom:-6px;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:var(--ter)}
+.nav .tel{border:1.5px solid currentColor;padding:9px 16px;border-radius:2px}
+.burger{display:none;background:none;border:0;color:inherit;width:46px;height:46px;padding:11px;cursor:pointer}
+.burger span{display:block;height:2px;background:currentColor;margin:5px 0}
+
+/* pierwszy ekran */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:#3b3a33}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,20,18,.78) 0%,rgba(20,20,18,.45) 45%,rgba(20,20,18,.05) 75%),linear-gradient(0deg,rgba(20,20,18,.55),rgba(20,20,18,0) 45%)}
+.hero .wrap{position:relative;z-index:2;width:100%;max-width:var(--w);padding-top:120px;padding-bottom:clamp(48px,9vh,110px)}
+.hero h1{font-size:clamp(36px,4.4vw,64px);max-width:15em;font-weight:400}
+.hero h1 em{display:block}
+.hero h1 em{font-style:italic;color:#F0B8A6}
+.hero .lead{font-size:clamp(17px,1.5vw,21px);max-width:34em;margin:22px 0 32px;color:#F4F1EE}
+.hero .akcje{display:flex;flex-wrap:wrap;gap:14px}
+.hero .rytm{color:#fff}
+
+/* terminy */
+.terminy{padding:clamp(70px,9vw,120px) 0;background:#fff}
+.glowa{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:42px}
+.glowa p{max-width:30em;color:var(--muted);margin:14px 0 0}
+.link{font-weight:500;text-decoration:none;border-bottom:1.5px solid var(--ter);padding-bottom:3px;white-space:nowrap}
+.karty{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.karta{display:flex;flex-direction:column;background:#fff}
+.karta .foto{aspect-ratio:4/3;overflow:hidden;background:var(--gray)}
+.karta .foto img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.karta:hover .foto img{transform:scale(1.03)}
+.karta .data{display:flex;align-items:center;gap:10px;margin:22px 0 10px;font-weight:600;color:var(--ter-d);font-size:15px}
+.karta .data::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ter)}
+.karta h3{margin-bottom:12px}
+.karta p{color:var(--muted);font-size:16px}
+
+/* sciezki */
+.sciezki{background:var(--gray);padding:clamp(70px,9vw,120px) 0}
+.sciezki .intro{max-width:40em;margin-bottom:46px}
+.sciezki .intro p{color:var(--muted);margin-top:16px}
+.lista{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.sc{display:grid;grid-template-columns:44% 1fr;background:#fff;min-height:300px}
+.sc .foto{position:relative;overflow:hidden}
+.sc .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sc .tresc{padding:30px 30px 28px;display:flex;flex-direction:column}
+.sc .rytm{color:var(--ink);margin-bottom:16px}
+.sc h3{margin-bottom:10px}
+.sc p{color:var(--muted);font-size:16px;flex:1}
+.sc .link{align-self:flex-start}
+
+/* idea */
+.idea{background:var(--ink);color:#fff;overflow:hidden}
+.idea .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center;padding-top:clamp(70px,9vw,120px);padding-bottom:clamp(70px,9vw,120px)}
+.idea blockquote{margin:0;font:400 clamp(28px,3.4vw,44px)/1.22 Fraunces,Georgia,serif}
+.idea blockquote em{color:var(--ter);font-style:italic}
+.idea .podpis{margin-top:26px;color:#BDBDB8;font-size:16px}
+.idea .rytm{color:#fff}
+.idea .kroki{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px;border-top:1px solid #3A3A37;padding-top:26px}
+.idea .kroki b{display:block;font:500 20px/1.2 Fraunces,serif;margin-bottom:6px}
+.idea .kroki span{color:#BDBDB8;font-size:15px;line-height:1.5}
+.idea figure{margin:0;position:relative}
+.idea figure img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.idea figcaption{font-size:14px;color:#9A9A95;margin-top:12px}
+
+/* o mnie */
+.omnie{padding:clamp(70px,9vw,120px) 0}
+.omnie .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(30px,6vw,90px);align-items:center}
+.omnie .foto img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+.omnie h2{margin-bottom:22px}
+.omnie p{color:#3A3D40}
+.fakty{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:12px}
+.fakty li{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:baseline}
+.fakty li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ter);transform:translateY(-1px)}
+.zaufali{border-top:1px solid var(--line);padding-top:20px;font-size:15px;color:var(--muted)}
+.zaufali b{color:var(--ink);font-weight:500}
+
+/* opinie */
+.opinie{background:var(--gray);padding:clamp(70px,9vw,110px) 0}
+.tor,.gal{--l:max(24px,calc((100vw - var(--w))/2 + 24px));scroll-padding-left:var(--l)}
+.tor{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px var(--l) 10px;cursor:grab}
+.tor::-webkit-scrollbar{display:none}
+.tor.ciag{cursor:grabbing;scroll-snap-type:none}
+.op{flex:0 0 min(420px,84vw);scroll-snap-align:start;background:#fff;padding:32px 30px;display:flex;flex-direction:column;user-select:none}
+.op p{font:400 19px/1.5 Fraunces,Georgia,serif;flex:1;margin-bottom:22px}
+.op b{font-weight:600;display:block}
+.op span{color:var(--muted);font-size:15px}
+.strzalki{display:flex;gap:10px}
+.strzalki button{width:50px;height:50px;border:1.5px solid var(--ink);background:none;color:var(--ink);cursor:pointer;font-size:20px;border-radius:2px}
+.strzalki button:hover{background:var(--ink);color:#fff}
+
+/* galeria */
+.galeria{padding:clamp(70px,9vw,110px) 0 clamp(50px,6vw,80px)}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 var(--l);cursor:grab}
+.gal::-webkit-scrollbar{display:none}
+.gal.ciag{cursor:grabbing;scroll-snap-type:none}
+.gal img{flex:0 0 auto;height:clamp(240px,34vw,440px);width:auto;scroll-snap-align:start;user-select:none;-webkit-user-drag:none}
+
+/* kontakt */
+.kontakt{background:var(--ink);color:#fff;padding:clamp(70px,9vw,120px) 0}
+.kontakt .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px)}
+.kontakt h2{margin-bottom:20px}
+.kontakt .opis{color:#CFCFCA;max-width:30em}
+.dane{display:grid;gap:18px;margin-top:30px}
+.dane a,.dane div{text-decoration:none;display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:center;font-size:18px}
+.dane small{display:block;color:#9A9A95;font-size:14px}
+.dane svg{width:22px;height:22px;fill:none;stroke:var(--ter);stroke-width:1.6}
+form{background:#262624;padding:clamp(24px,3vw,38px);display:grid;gap:16px}
+label{display:grid;gap:7px;font-size:14px;color:#CFCFCA}
+input,select,textarea{font:inherit;color:#fff;background:#1D1D1B;border:1px solid #45453F;padding:13px 14px;border-radius:2px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ter);outline-offset:0;border-color:transparent}
+textarea{min-height:120px;resize:vertical}
+.zgoda{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.5}
+.zgoda input{width:18px;height:18px;margin-top:2px;flex:none}
+.info{font-size:13px;color:#9A9A95;margin:0}
+
+/* stopka */
+.stopka{background:#151513;color:#BDBDB8;padding:48px 0 30px;font-size:15px}
+.stopka .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+.stopka .logo{width:210px;color:#fff;margin-bottom:16px}
+.stopka h4{color:#fff;font:500 16px Jost,sans-serif;margin:0 0 12px}
+.stopka ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:#fff}
+.dol{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid #2E2E2B;padding-top:22px;margin-top:10px;font-size:14px}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+/* menu mobilne */
+.panel{position:fixed;inset:0;z-index:60;background:var(--ink);color:#fff;display:flex;flex-direction:column;padding:22px 24px 30px;transform:translateY(-100%);transition:transform .3s ease;visibility:hidden}
+.panel.otw{transform:none;visibility:visible}
+.panel .pg{display:flex;justify-content:space-between;align-items:center}
+.panel .zamknij{background:none;border:0;color:#fff;font-size:34px;line-height:1;width:46px;height:46px;cursor:pointer}
+.panel nav{display:grid;gap:4px;margin-top:30px}
+.panel nav a{font:400 28px/1.3 Fraunces,serif;text-decoration:none;padding:6px 0;display:flex;align-items:center;gap:14px}
+.panel nav a.akt::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ter)}
+.panel .btn{margin-top:auto}
+
+@media (max-width:1180px){.nav a:not(.tel){display:none}.burger{display:block}.nav .tel{display:none}}
+@media (max-width:980px){
+ .karty{grid-template-columns:1fr 1fr}.karty .karta:last-child{display:none}
+ .lista{grid-template-columns:1fr}
+ .idea .wrap,.omnie .wrap,.kontakt .wrap{grid-template-columns:1fr}
+ .omnie .foto{max-width:520px}
+ .stopka .wrap{grid-template-columns:1fr 1fr}.stopka .marka{grid-column:1/-1}
+}
+@media (max-width:640px){
+ body{font-size:16px}
+ .wrap{padding:0 20px}
+ .top .wrap{height:66px}
+ .logo{width:178px}
+ .hero .wrap{padding-top:96px;padding-bottom:34px}
+ .hero h1{font-size:clamp(31px,8.6vw,40px)}
+ .hero .lead{margin:16px 0 26px;font-size:16.5px;line-height:1.55}
+ .hero .rytm{margin-bottom:16px}
+ .hero .akcje{flex-direction:column;gap:10px}
+ .hero .btn{width:100%;min-height:50px}
+ .hero::after{background:linear-gradient(0deg,rgba(20,20,18,.86) 0%,rgba(20,20,18,.6) 45%,rgba(20,20,18,.15) 75%)}
+ .glowa{flex-direction:column;align-items:flex-start}
+ .karty{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:0 -20px;padding:0 20px;scrollbar-width:none;scroll-padding-left:20px}
+ .karty::-webkit-scrollbar{display:none}
+ .karty .karta,.karty .karta:last-child{display:flex;flex:0 0 82%;scroll-snap-align:start}
+ .sc{grid-template-columns:1fr}
+ .sc .foto{aspect-ratio:16/10}
+ .sc .tresc{padding:24px 22px}
+ .idea .kroki{grid-template-columns:1fr;gap:16px}
+ .tor,.gal{--l:20px}
+ .strzalki{display:none}
+}
+@media (max-width:640px) and (max-height:700px){
+ .hero .wrap{padding-top:80px;padding-bottom:22px}
+ .hero h1{font-size:30px}
+ .hero .lead{margin:12px 0 24px;font-size:15.5px}
+ .hero .rytm{margin-bottom:12px}
+ .hero .btn{min-height:46px}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="logo" href="#" aria-label="Piotr Kurpiasz - strona główna"><svg role="img" aria-label="Piotr Kurpiasz - Everyday Resilience" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 265.56"><g><g><path class="cls-1" d="M61.12 8Q50.56 3.3 35.66 3.29H3.51A4.25 4.25 0 00.86 4 2.38 2.38 0 000 6c0 1.38.9 2.35 2.72 2.88l4.65.86a5.16 5.16 0 012.69 1.39 3.5 3.5 0 01.9 2.48v79.62a3.48 3.48 0 01-.9 2.47 5.17 5.17 0 01-2.69 1.4l-4.65.9C.9 98.48 0 99.46 0 100.89a2.4 2.4 0 00.86 1.94 4.05 4.05 0 002.65.71H38a4.09 4.09 0 002.69-.71 2.46 2.46 0 00.82-1.94 2.77 2.77 0 00-.68-2 3.71 3.71 0 00-2.3-.89l-7.24-.86a4.24 4.24 0 01-2.68-1.33 3.74 3.74 0 01-.9-2.54V66.6c1.24.42 2.51.81 3.87 1.14a59.07 59.07 0 0014 1.57 48.28 48.28 0 0019.65-3.72 30.09 30.09 0 0013-10.45 27.42 27.42 0 004.62-15.9 31.72 31.72 0 00-5.55-18.55Q71.68 12.61 61.12 8m2 44a20.63 20.63 0 01-8.67 8.37 27.46 27.46 0 01-12.84 2.87 45.42 45.42 0 01-7.49-.61A38.52 38.52 0 0127.71 61V9.1h7.52a34.58 34.58 0 0116.54 3.72A26.26 26.26 0 0162.48 23.2a31.29 31.29 0 013.76 15.61A26.36 26.36 0 0163.12 52M152.59 11.13a5.34 5.34 0 012.58-1.39l4.73-.86c1.81-.53 2.72-1.5 2.72-2.94a2.44 2.44 0 00-.82-2 4.26 4.26 0 00-2.69-.68h-31.65a4.4 4.4 0 00-2.72.68 2.38 2.38 0 00-.86 2c0 1.44.93 2.41 2.79 2.94l4.65.86a5.36 5.36 0 012.68 1.39 3.4 3.4 0 01.94 2.48v79.62a3.38 3.38 0 01-.94 2.47 5.37 5.37 0 01-2.65 1.4l-4.65.86c-1.86.52-2.79 1.5-2.79 2.93a2.4 2.4 0 00.86 1.94 4.26 4.26 0 002.72.71h31.65a4.13 4.13 0 002.69-.71 2.46 2.46 0 00.82-1.94c0-1.43-.91-2.41-2.72-2.93l-4.73-.86a5.35 5.35 0 01-2.58-1.4 3.41 3.41 0 01-.93-2.47V13.61a3.44 3.44 0 01.93-2.48M292.8 15.86a46.6 46.6 0 00-16-11 56.75 56.75 0 00-41.17-.07 46.1 46.1 0 00-15.9 10.82A48.64 48.64 0 00209.41 32a58.24 58.24 0 00-3.61 20.88 60.41 60.41 0 003.65 21.41 49.87 49.87 0 0010.34 16.86 46.39 46.39 0 0015.94 11 52.1 52.1 0 0020.48 3.9 53.93 53.93 0 0020.69-3.83 45.89 45.89 0 0016-10.81A48.67 48.67 0 00303.15 75a58.41 58.41 0 003.61-20.83 61.31 61.31 0 00-3.61-21.41 49.22 49.22 0 00-10.35-16.9m-6.87 67.06a28.92 28.92 0 01-10.25 12.57 27.07 27.07 0 01-15.39 4.4 26.29 26.29 0 01-11.74-2.75 34.09 34.09 0 01-10.21-7.88 51.5 51.5 0 01-8-12.14 69.49 69.49 0 01-5.26-15.47 83.08 83.08 0 01-1.86-17.9q0-11.39 3.65-19.54a28.7 28.7 0 0110.2-12.54 26.81 26.81 0 0115.2-4.37 26.08 26.08 0 0111.81 2.8 35.26 35.26 0 0110.24 7.9 50.43 50.43 0 018.06 12 69.85 69.85 0 015.3 15.43 80.89 80.89 0 011.9 17.83q0 11.46-3.65 19.62M429.42 4.37a6.18 6.18 0 00-1.61-3.08 4.19 4.19 0 00-2.9-.93 4.65 4.65 0 00-2.54.71c-.74.48-1.57 1-2.51 1.47a8.16 8.16 0 01-3.83.75h-51.12a8.2 8.2 0 01-3.8-.75 28.43 28.43 0 01-2.51-1.47 4.57 4.57 0 00-2.6-.71 4.21 4.21 0 00-2.9.93 6.26 6.26 0 00-1.61 3.08l-4.86 22.55a4.49 4.49 0 00.24 2.8 2.64 2.64 0 002 1.36 3.51 3.51 0 002.43-.29 4 4 0 001.7-2.08 102.74 102.74 0 015.9-12.35 14.61 14.61 0 015.16-5.55 14.17 14.17 0 016.7-1.43h11.31v83.85a3.48 3.48 0 01-.9 2.47 5.18 5.18 0 01-2.68 1.4l-4.65.86c-1.82.52-2.72 1.5-2.72 2.93a2.37 2.37 0 00.86 1.94 4.08 4.08 0 002.64.71h31.65q3.51 0 3.51-2.65c0-1.43-.91-2.41-2.72-2.93l-4.66-.86a5.33 5.33 0 01-2.64-1.4 3.41 3.41 0 01-.93-2.47V9.38h11.31a14.36 14.36 0 016.77 1.43 14.52 14.52 0 015.15 5.55 95.45 95.45 0 015.84 12.35 4.42 4.42 0 001.75 2.08 3.39 3.39 0 002.4.29 2.77 2.77 0 002-1.36 4.12 4.12 0 00.21-2.8zM565.83 97.89a11.6 11.6 0 01-4.3-1.83 12.1 12.1 0 01-2.86-3.19l-19-29.56a33.49 33.49 0 008.24-3.91 26.49 26.49 0 008.68-9.4 25.8 25.8 0 003.08-12.64 29.29 29.29 0 00-5.55-17.58q-5.55-7.69-16.22-12.1t-26-4.41h-32.71a4.4 4.4 0 00-2.72.68 2.35 2.35 0 00-.86 2c0 1.44.93 2.41 2.79 2.94l4.66.86a5.37 5.37 0 012.64 1.39 3.44 3.44 0 01.93 2.48v79.61a3.41 3.41 0 01-.93 2.47 5.38 5.38 0 01-2.64 1.4l-4.66.9c-1.86.52-2.79 1.5-2.79 2.93a2.37 2.37 0 00.86 1.94 4.2 4.2 0 002.72.71h33q3.49 0 3.5-2.65a2.63 2.63 0 00-.57-1.75A4.65 4.65 0 00513 98l-6.37-.86a4.66 4.66 0 01-2.4-1.4 3.72 3.72 0 01-.82-2.47V63.83l.82.29A46.86 46.86 0 00512 66a57.88 57.88 0 008.74.65c1 0 2-.06 3-.14l16.81 27.29a4.26 4.26 0 01.86 2.8q-.21 1-1.86 1.5l-2.65.58a4 4 0 00-1.68.89 1.8 1.8 0 00-.54 1.32c0 1.77 1.2 2.65 3.58 2.65h27.93a4.52 4.52 0 002.79-.71 2.32 2.32 0 00.93-1.94 2.19 2.19 0 00-.79-1.75 8.37 8.37 0 00-3.29-1.25m-47.76-37.24a48.31 48.31 0 01-7.45-.57 38.09 38.09 0 01-6.73-1.65l-.5-.19V8.81h8a34.27 34.27 0 0116.36 3.69 26.28 26.28 0 0110.67 10.16 28.92 28.92 0 013.76 14.79q0 11.25-6.41 17.22t-17.72 6M764 97.6a12.28 12.28 0 01-4.22-1.6 11.12 11.12 0 01-3.26-3.4L723 40.67l22.46-21.84c2.15-2 3.91-3.61 5.3-4.83s2.54-2.16 3.47-2.83a13.62 13.62 0 012.47-1.47A14.42 14.42 0 01759 9a12.22 12.22 0 003.33-1.32 2 2 0 00.82-1.69 2.33 2.33 0 00-.9-2 4.71 4.71 0 00-2.83-.68h-26.2a4.64 4.64 0 00-2.73.68 2.29 2.29 0 00-.92 2 2.37 2.37 0 00.64 1.69 4.77 4.77 0 002.15 1.11l4.51.93a4.88 4.88 0 012.69 1.64 2.71 2.71 0 01.17 2.62 10.78 10.78 0 01-2.57 3.54l-41.58 41V13.61a3.44 3.44 0 01.93-2.48 5.4 5.4 0 012.65-1.39l4.66-.86c1.81-.53 2.71-1.5 2.71-2.94a2.41 2.41 0 00-.82-2 4.21 4.21 0 00-2.71-.65h-31.62a4.27 4.27 0 00-2.65.68 2.38 2.38 0 00-.86 2c0 1.44.91 2.41 2.72 2.94l4.66.86a5.21 5.21 0 012.68 1.39 3.5 3.5 0 01.9 2.48v79.59a3.48 3.48 0 01-.9 2.47 5.22 5.22 0 01-2.68 1.4l-4.66.86c-1.81.52-2.72 1.5-2.72 2.93a2.4 2.4 0 00.86 1.94 4.07 4.07 0 002.65.71h31.08a4 4 0 002.68-.71 2.44 2.44 0 00.83-1.94 2.64 2.64 0 00-.58-1.75 4.6 4.6 0 00-2.15-1.14l-4.36-.86a4.71 4.71 0 01-2.48-1.4 3.72 3.72 0 01-.82-2.47V67.28l15.21-14.78 26 40.09a5.57 5.57 0 011.21 3.15c-.07.76-.66 1.29-1.76 1.57l-4.58.79a3.77 3.77 0 00-2 1 2.49 2.49 0 00-.68 1.78 2.35 2.35 0 00.9 1.94 4.48 4.48 0 002.82.71h31.7a4.68 4.68 0 002.82-.71 2.21 2.21 0 001-1.86 2.58 2.58 0 00-.82-1.94 8.24 8.24 0 00-3.4-1.42M897.83 4a4.08 4.08 0 00-2.61-.72h-25.49a4.12 4.12 0 00-2.58.72 2.29 2.29 0 00-.93 1.93 2.47 2.47 0 00.71 1.8A6.13 6.13 0 00869.65 9l3.94.65a7.25 7.25 0 014.16 2 6.69 6.69 0 011.43 4.12l2.51 45.61q.21 2.87.35 6.16c.1 2.19.19 4.91.29 8.16a22.13 22.13 0 01-2.9 12.57 20.81 20.81 0 01-9.2 8.09 33.85 33.85 0 01-14.47 2.83q-12.32 0-19.29-6.16t-6.63-18.55c0-2.38.12-5 .21-7.8s.24-6 .44-9.45l2.36-43.11A4.54 4.54 0 01834 11a6.38 6.38 0 013.33-1.43l4-.72a5.47 5.47 0 002.69-1.07 2.47 2.47 0 00.75-1.87 2.34 2.34 0 00-.9-1.93 4.1 4.1 0 00-2.61-.72h-33.83a4.24 4.24 0 00-2.65.72 2.31 2.31 0 00-.93 1.93q0 2.29 3.51 3l3.94.65a7.15 7.15 0 013.7 1.54 3.55 3.55 0 011 3.08l-2.34 43.32q-.15 3.64-.36 7.13c-.14 2.31-.26 4.45-.36 6.4s-.16 3.59-.21 4.87A27 27 0 00817 91.76q4.44 6.78 13.36 10.49T852.4 106q12.45 0 20.76-3.91a27.55 27.55 0 0012.39-10.73 28 28 0 003.79-15.65q-.14-3.72-.32-7.16t-.39-7l-2.58-45.4a6.38 6.38 0 011-4.22c.79-1.1 2.3-1.89 4.55-2.37l3.69-.56A5.77 5.77 0 00898 7.81a2.48 2.48 0 00.76-1.87 2.34 2.34 0 00-.9-1.93M1031 97.89a11.53 11.53 0 01-4.3-1.83 12.12 12.12 0 01-2.87-3.19l-19.05-29.56a33.49 33.49 0 008.22-3.91 26.4 26.4 0 008.73-9.38 25.8 25.8 0 003.08-12.64 29.28 29.28 0 00-5.54-17.58q-5.55-7.69-16.22-12.1t-26-4.41h-32.71a4.4 4.4 0 00-2.72.68 2.35 2.35 0 00-.86 2c0 1.44.93 2.41 2.79 2.94l4.66.86a5.4 5.4 0 012.65 1.39 3.47 3.47 0 01.92 2.48v79.59a3.45 3.45 0 01-.92 2.47 5.41 5.41 0 01-2.65 1.4l-4.66.86c-1.86.52-2.79 1.5-2.79 2.93a2.37 2.37 0 00.86 1.94 4.2 4.2 0 002.72.71h33q3.51 0 3.51-2.65a2.69 2.69 0 00-.57-1.75 4.69 4.69 0 00-2.15-1.14l-6.37-.86a4.66 4.66 0 01-2.4-1.4 3.72 3.72 0 01-.82-2.47V63.83l.82.29a47.1 47.1 0 007.77 1.88 57.88 57.88 0 008.74.65c1 0 2-.06 3-.14l16.83 27.29a4.29 4.29 0 01.87 2.8c-.15.67-.77 1.17-1.87 1.5l-2.64.58a4 4 0 00-1.69.89 1.8 1.8 0 00-.54 1.32q0 2.65 3.59 2.65h27.92a4.52 4.52 0 002.79-.71 2.32 2.32 0 00.93-1.94 2.22 2.22 0 00-.78-1.75 8.44 8.44 0 00-3.29-1.25m-47.77-37.24a48.31 48.31 0 01-7.45-.57 38.3 38.3 0 01-6.77-1.65l-.5-.19V8.81h8a34.24 34.24 0 0116.36 3.69 26.37 26.37 0 0110.68 10.16 29 29 0 013.75 14.79q0 11.25-6.41 17.22t-17.72 6M1133.13 8q-10.56-4.65-25.45-4.66h-32.16a4.23 4.23 0 00-2.64.68 2.35 2.35 0 00-.86 2c0 1.44.9 2.41 2.72 2.94l4.65.86a5.17 5.17 0 012.68 1.39 3.5 3.5 0 01.9 2.48v79.54a3.48 3.48 0 01-.9 2.47 5.18 5.18 0 01-2.68 1.4l-4.65.86c-1.82.52-2.72 1.5-2.72 2.93a2.37 2.37 0 00.86 1.94 4 4 0 002.64.71H1110a4 4 0 002.68-.71 2.43 2.43 0 00.82-1.94 2.77 2.77 0 00-.68-2 3.68 3.68 0 00-2.25-.93l-7.23-.86a4.24 4.24 0 01-2.68-1.33 3.74 3.74 0 01-.9-2.54V66.6c1.24.42 2.51.81 3.86 1.14a59.13 59.13 0 0014 1.57 48.21 48.21 0 0019.65-3.72 30.18 30.18 0 0013-10.45 27.42 27.42 0 004.62-15.9 31.72 31.72 0 00-5.63-18.55q-5.56-8.08-16.13-12.69m2 44a20.63 20.63 0 01-8.67 8.37 27.5 27.5 0 01-12.85 2.87 45.3 45.3 0 01-7.48-.61 38.28 38.28 0 01-6.41-1.61V9.1h7.51a34.6 34.6 0 0116.55 3.72 26.17 26.17 0 0110.7 10.38 31.18 31.18 0 013.76 15.61 26.46 26.46 0 01-3.1 13.19M1224.61 11.13a5.35 5.35 0 012.57-1.39l4.73-.86c1.81-.53 2.72-1.5 2.72-2.94a2.39 2.39 0 00-.83-2 4.23 4.23 0 00-2.68-.68h-31.65a4.4 4.4 0 00-2.72.68 2.38 2.38 0 00-.86 2c0 1.44.93 2.41 2.79 2.94l4.66.86a5.4 5.4 0 012.65 1.39 3.44 3.44 0 01.93 2.48v79.62a3.41 3.41 0 01-.93 2.47 5.41 5.41 0 01-2.65 1.4l-4.66.86c-1.86.52-2.79 1.5-2.79 2.93a2.4 2.4 0 00.86 1.94 4.26 4.26 0 002.72.71h31.65a4.09 4.09 0 002.68-.71 2.41 2.41 0 00.83-1.94c0-1.43-.91-2.41-2.72-2.93l-4.73-.86a5.36 5.36 0 01-2.57-1.4 3.38 3.38 0 01-.94-2.47V13.61a3.4 3.4 0 01.94-2.48M1367.6 97.82a7.35 7.35 0 01-3.86-2 11.61 11.61 0 01-2.3-4.4l-26.56-78.32a4.68 4.68 0 01-.25-3c.26-.6 1.09-1 2.47-1.32a6 6 0 002.65-1.15 2.38 2.38 0 00.79-1.86 2.19 2.19 0 00-.9-1.83 4.73 4.73 0 00-2.83-.68h-29.72a4.74 4.74 0 00-2.79.68 2.23 2.23 0 00-.93 1.9 2.27 2.27 0 00.79 1.72 7.19 7.19 0 002.84 1.32c1.72.43 2.74 1 3 1.75s.18 2-.4 3.69l-25.2 75.12a22.46 22.46 0 01-2.26 5.44 6.79 6.79 0 01-3.12 2.36l-2.72.93a5.94 5.94 0 00-2.11 1.26 2.23 2.23 0 00-.54 1.54 2.27 2.27 0 00.9 1.86 4.43 4.43 0 002.76.71h22.19a4.44 4.44 0 002.8-.71 2.39 2.39 0 00.85-1.94 2 2 0 00-.67-1.64 6 6 0 00-2.12-1l-4.8-.86a9.12 9.12 0 01-3.18-1.8 3.55 3.55 0 01-1-2.68 14.18 14.18 0 01.86-4.26l6.28-18.83h38.16l7.4 22.12a13.07 13.07 0 01.83 3.83c0 .79-.66 1.33-1.9 1.62l-5.08.78a5.36 5.36 0 00-2.12 1.08 2.16 2.16 0 00-.68 1.64 2.35 2.35 0 00.9 1.94 4.41 4.41 0 002.76.71h28.5a4.59 4.59 0 002.79-.71 2.32 2.32 0 00.93-1.94 2.38 2.38 0 00-.68-1.75 7.1 7.1 0 00-2.69-1.32m-67.07-34.16l17-51 17 51zM1471.36 5a6.67 6.67 0 00-1.39-2.9 2.77 2.77 0 00-2-.82 2.45 2.45 0 00-2.51 1.54c-.43 1-.82 2-1.18 3a2.07 2.07 0 01-2.11 1.51 9.15 9.15 0 01-4.26-1.51 43.25 43.25 0 00-6.91-3 34.1 34.1 0 00-11-1.5 36.45 36.45 0 00-16.44 3.51 26.78 26.78 0 00-11 9.77 27.14 27.14 0 00-3.93 14.72A30.25 30.25 0 001411.5 43a28.48 28.48 0 009.38 10.53 66.77 66.77 0 0017.19 8.23q10.74 3.66 16.29 7.13c3.69 2.32 6.22 4.71 7.55 7.2a16.76 16.76 0 012 8.09 15.25 15.25 0 01-4.59 11.35c-3 2.89-7.19 4.33-12.53 4.33a29.64 29.64 0 01-11-2.11 30.45 30.45 0 01-10.14-6.77 45 45 0 01-8.55-12.32 4.64 4.64 0 00-1.83-2.11 3.23 3.23 0 00-2.47-.11 3.6 3.6 0 00-1.86 1.47 3 3 0 00-.29 2.26l5.3 22.55a4.8 4.8 0 001.11 2.4 2.64 2.64 0 002 .76 2.31 2.31 0 001.93-.94 10.82 10.82 0 001.29-2.18 11.1 11.1 0 011.29-2.18 2.31 2.31 0 011.93-.93 10.4 10.4 0 014 1.53 49 49 0 007.38 3.12 33.19 33.19 0 0010.84 1.58q9.74 0 16.51-3.62a25.43 25.43 0 0013.93-23 27.38 27.38 0 00-2.72-12.71 27.93 27.93 0 00-9.31-10.1 78.73 78.73 0 00-17.62-8.63 77.8 77.8 0 01-15.61-7.44q-5.45-3.66-7.52-7.56a17.54 17.54 0 01-2.08-8.34q0-7.67 4.91-12.35t13.07-4.69a29.32 29.32 0 0111.17 2.22 31.4 31.4 0 0110.42 7.27 51.78 51.78 0 019.2 13.71 4.2 4.2 0 001.79 2 3.29 3.29 0 004.37-1.62 3.58 3.58 0 00.07-2.72zM1599.68 75.15a2.33 2.33 0 00-1.93-1.25 3.53 3.53 0 00-2.37.22 3.44 3.44 0 00-1.57 1.93l-2.22 6a56.88 56.88 0 01-3.76 8 16.57 16.57 0 01-4 4.76 12.2 12.2 0 01-5 2.29 31 31 0 01-6.55.61h-33.07l56.64-86.57a15.71 15.71 0 001.39-2.61 5.88 5.88 0 00.47-2.12 2.84 2.84 0 00-1-2.22 4.27 4.27 0 00-2.9-.86h-52.63a6.93 6.93 0 01-3.55-.82c-.92-.55-1.78-1.1-2.57-1.65a4.44 4.44 0 00-2.54-.82 3.89 3.89 0 00-2.87 1.07 7.26 7.26 0 00-1.65 3.4l-4.29 20.27a4.22 4.22 0 00.32 3 2.81 2.81 0 002.11 1.32 3.72 3.72 0 002.4-.35 4.6 4.6 0 001.9-2.22l2.08-5.59a23.74 23.74 0 013.89-7 12.85 12.85 0 015-3.65 17 17 0 016.31-1.11h30.42L1521.27 96a14.5 14.5 0 00-1.28 2.43 5.37 5.37 0 00-.44 2.08 2.75 2.75 0 00.94 2.18 4.33 4.33 0 002.93.82h58.22a8.84 8.84 0 013.72.65c.91.43 1.73.86 2.47 1.29a4.69 4.69 0 002.4.64 3.73 3.73 0 002.9-1.07 7.23 7.23 0 001.47-3.15l5.3-24.14a4.25 4.25 0 00-.22-2.61"/><path class="cls-2" d="M272.82 182.59h-27.29v19.87h26.49v7.02h-26.49v25.99h27.29v7.02h-34.71v-66.92h34.71v7.02zM306.74 200.85l12.44 28.1 12.44-28.1h8.03l-20.47 44.35-20.47-44.35h8.03zM404.27 231.86a25.19 25.19 0 01-5.13 6.72 20.19 20.19 0 01-13.84 5.11c-10 0-20.57-6.32-20.57-21.77 0-12.44 7.63-22.07 20.17-22.07 8.13 0 13.24 4 15.75 7.62s4.12 10.14 3.91 15.66h-32.4c.1 8.62 6 14.14 13.24 14.14a12.65 12.65 0 008.53-3 16.54 16.54 0 004.31-5.72zm-7.13-14.75c-1.21-6.52-6.12-10.84-12.24-10.84s-11.14 4.62-12.24 10.84zM435.68 200.85h7.22v4.52c.7-1.11 3.81-5.52 9.43-5.52a15.3 15.3 0 016.42 1.7l-3.42 6.53a7.36 7.36 0 00-4.21-1.41 7 7 0 00-5.81 2.61c-1.21 1.61-2.41 4.41-2.41 11.24v22h-7.22zM501.69 238.58l-19.16-37.73h8.22l14.76 29.8 13.54-29.8h8.03l-30.6 64.71h-8.03l13.24-26.98zM586.68 169.35h7.22v73.14h-7.22v-5.82a17.56 17.56 0 01-14.25 7c-10.53 0-20.27-7.42-20.27-22.07 0-14.35 9.63-21.77 20.27-21.77a17.23 17.23 0 0114.25 6.92zm-27.09 52.27c0 8.93 5 15.65 13.64 15.65 8.83 0 13.85-7.32 13.85-15.55 0-10.73-7.43-15.45-13.85-15.45-7.12 0-13.64 5.22-13.64 15.35M659.52 200.85h7.22v41.64h-7.22v-5.82a17.56 17.56 0 01-14.24 7c-10.54 0-20.28-7.42-20.28-22.07 0-14.35 9.64-21.77 20.28-21.77a17.21 17.21 0 0114.24 6.92zm-27.09 20.77c0 8.93 5 15.65 13.64 15.65 8.84 0 13.85-7.32 13.85-15.55 0-10.73-7.43-15.45-13.85-15.45-7.12 0-13.64 5.22-13.64 15.35M713.6 238.58l-19.16-37.73h8.23l14.74 29.8 13.55-29.8h8.02l-30.6 64.71h-8.02l13.24-26.98zM822.67 175.57c4.51 0 11.24.3 16.25 3.71 3.91 2.61 7.33 7.73 7.33 14.85 0 10.24-6.73 17.76-16.86 18.46l21.27 29.9h-9l-20.37-29.3h-1.9v29.3h-7.43v-66.92zm-3.31 31h4.72c9.22 0 14.74-4.41 14.74-12.24 0-3.71-1.1-7.42-5.32-9.83-3-1.7-6.42-1.91-9.63-1.91h-4.51zM915.48 231.86a25.15 25.15 0 01-5.12 6.72 20.21 20.21 0 01-13.84 5.11c-10 0-20.57-6.32-20.57-21.77 0-12.44 7.63-22.07 20.17-22.07 8.12 0 13.24 4 15.74 7.62s4.12 10.14 3.92 15.66h-32.41c.1 8.62 6 14.14 13.25 14.14a12.69 12.69 0 008.53-3 16.66 16.66 0 004.31-5.72zm-7.12-14.75c-1.21-6.52-6.13-10.84-12.24-10.84s-11.14 4.62-12.25 10.84zM964 210.48a6.39 6.39 0 00-5.82-4.21c-2.6 0-5 1.51-5 4.72 0 3 2 3.91 6.73 5.91 6 2.51 8.83 4.42 10.43 6.43a9.82 9.82 0 012.21 6.72c0 8.73-6.32 13.64-14.35 13.64a14.88 14.88 0 01-14.54-10.63l6.22-2.61c.8 2.21 3.21 6.82 8.43 6.82a6.45 6.45 0 006.81-6.62c0-3.91-2.81-5.22-6.71-6.92-5-2.21-8.23-3.81-10.14-6.12a9.08 9.08 0 01-1.9-6.12c0-7.32 5.11-11.64 12.13-11.64 2.21 0 8.13.4 11.44 7.53zM1005.88 180a5.12 5.12 0 11-5.11 5.12 5.14 5.14 0 015.11-5.12m3.62 62.51h-7.22v-41.66h7.22zM1043.21 169.35h7.22v73.14h-7.22zM1087.76 180a5.12 5.12 0 11-5.12 5.12 5.14 5.14 0 015.12-5.12m3.61 62.51h-7.22v-41.66h7.22zM1162 231.86a25.19 25.19 0 01-5.13 6.72 20.19 20.19 0 01-13.84 5.11c-10 0-20.57-6.32-20.57-21.77 0-12.44 7.63-22.07 20.17-22.07 8.13 0 13.24 4 15.75 7.62s4.12 10.14 3.91 15.66h-32.4c.1 8.62 6 14.14 13.24 14.14a12.65 12.65 0 008.53-3 16.54 16.54 0 004.31-5.72zm-7.13-14.75c-1.21-6.52-6.12-10.84-12.24-10.84s-11.14 4.62-12.24 10.84zM1193.42 200.85h7.22v4.82a14.65 14.65 0 0111.93-5.82c4.92 0 9.44 2 11.94 5.72 2.11 3.11 2.42 6.52 2.42 11.14v25.78h-7.23V216.9c0-2.5-.2-5.41-1.9-7.62a8.18 8.18 0 00-6.83-3 9.09 9.09 0 00-7.32 3.21c-2.81 3.31-3 8.23-3 11.24v21.77h-7.22zM1293.24 212.49a16.79 16.79 0 00-13-6.22c-7.72 0-14.74 5.42-14.74 15.55s7.22 15.45 14.64 15.45a17.73 17.73 0 0013.45-6.52v8.63a22.25 22.25 0 01-13.25 4.31c-12.94 0-22.27-9.23-22.27-21.77 0-12.74 9.43-22.07 22.27-22.07a22.07 22.07 0 0112.94 4zM1361.57 231.86a24.9 24.9 0 01-5.11 6.72 20.21 20.21 0 01-13.85 5.11c-10 0-20.57-6.32-20.57-21.77 0-12.44 7.63-22.07 20.17-22.07 8.13 0 13.24 4 15.75 7.62s4.11 10.14 3.91 15.66h-32.4c.1 8.62 6 14.14 13.24 14.14a12.65 12.65 0 008.53-3 16.42 16.42 0 004.31-5.72zm-7.12-14.75c-1.2-6.52-6.12-10.84-12.24-10.84s-11.13 4.62-12.24 10.84z"/></g></g></svg></a>
+  <nav class="nav" aria-label="Menu główne">
+   <a href="#terminy" class="akt">Wyjazdy i warsztaty</a>
+   <a href="#sciezki">Joga we Wrocławiu</a>
+   <a href="#sciezki">Kursy online</a>
+   <a href="#sciezki">Coaching</a>
+   <a href="#sciezki">Dla firm</a>
+   <a href="#omnie">O mnie</a>
+   <a href="#kontakt">Kontakt</a>
+   <a href="tel:+48502192755" class="tel">502 192 755</a>
+   <button class="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="panel"><span></span><span></span><span></span></button>
+  </nav>
+ </div>
+</header>
+
+<div class="panel" id="panel" aria-hidden="true">
+ <div class="pg"><a class="logo" href="#" aria-label="Piotr Kurpiasz"><svg role="img" aria-label="Piotr Kurpiasz - Everyday Resilience" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 265.56"><g><g><path class="cls-1" d="M61.12 8Q50.56 3.3 35.66 3.29H3.51A4.25 4.25 0 00.86 4 2.38 2.38 0 000 6c0 1.38.9 2.35 2.72 2.88l4.65.86a5.16 5.16 0 012.69 1.39 3.5 3.5 0 01.9 2.48v79.62a3.48 3.48 0 01-.9 2.47 5.17 5.17 0 01-2.69 1.4l-4.65.9C.9 98.48 0 99.46 0 100.89a2.4 2.4 0 00.86 1.94 4.05 4.05 0 002.65.71H38a4.09 4.09 0 002.69-.71 2.46 2.46 0 00.82-1.94 2.77 2.77 0 00-.68-2 3.71 3.71 0 00-2.3-.89l-7.24-.86a4.24 4.24 0 01-2.68-1.33 3.74 3.74 0 01-.9-2.54V66.6c1.24.42 2.51.81 3.87 1.14a59.07 59.07 0 0014 1.57 48.28 48.28 0 0019.65-3.72 30.09 30.09 0 0013-10.45 27.42 27.42 0 004.62-15.9 31.72 31.72 0 00-5.55-18.55Q71.68 12.61 61.12 8m2 44a20.63 20.63 0 01-8.67 8.37 27.46 27.46 0 01-12.84 2.87 45.42 45.42 0 01-7.49-.61A38.52 38.52 0 0127.71 61V9.1h7.52a34.58 34.58 0 0116.54 3.72A26.26 26.26 0 0162.48 23.2a31.29 31.29 0 013.76 15.61A26.36 26.36 0 0163.12 52M152.59 11.13a5.34 5.34 0 012.58-1.39l4.73-.86c1.81-.53 2.72-1.5 2.72-2.94a2.44 2.44 0 00-.82-2 4.26 4.26 0 00-2.69-.68h-31.65a4.4 4.4 0 00-2.72.68 2.38 2.38 0 00-.86 2c0 1.44.93 2.41 2.79 2.94l4.65.86a5.36 5.36 0 012.68 1.39 3.4 3.4 0 01.94 2.48v79.62a3.38 3.38 0 01-.94 2.47 5.37 5.37 0 01-2.65 1.4l-4.65.86c-1.86.52-2.79 1.5-2.79 2.93a2.4 2.4 0 00.86 1.94 4.26 4.26 0 002.72.71h31.65a4.13 4.13 0 002.69-.71 2.46 2.46 0 00.82-1.94c0-1.43-.91-2.41-2.72-2.93l-4.73-.86a5.35 5.35 0 01-2.58-1.4 3.41 3.41 0 01-.93-2.47V13.61a3.44 3.44 0 01.93-2.48M292.8 15.86a46.6 46.6 0 00-16-11 56.75 56.75 0 00-41.17-.07 46.1 46.1 0 00-15.9 10.82A48.64 48.64 0 00209.41 32a58.24 58.24 0 00-3.61 20.88 60.41 60.41 0 003.65 21.41 49.87 49.87 0 0010.34 16.86 46.39 46.39 0 0015.94 11 52.1 52.1 0 0020.48 3.9 53.93 53.93 0 0020.69-3.83 45.89 45.89 0 0016-10.81A48.67 48.67 0 00303.15 75a58.41 58.41 0 003.61-20.83 61.31 61.31 0 00-3.61-21.41 49.22 49.22 0 00-10.35-16.9m-6.87 67.06a28.92 28.92 0 01-10.25 12.57 27.07 27.07 0 01-15.39 4.4 26.29 26.29 0 01-11.74-2.75 34.09 34.09 0 01-10.21-7.88 51.5 51.5 0 01-8-12.14 69.49 69.49 0 01-5.26-15.47 83.08 83.08 0 01-1.86-17.9q0-11.39 3.65-19.54a28.7 28.7 0 0110.2-12.54 26.81 26.81 0 0115.2-4.37 26.08 26.08 0 0111.81 2.8 35.26 35.26 0 0110.24 7.9 50.43 50.43 0 018.06 12 69.85 69.85 0 015.3 15.43 80.89 80.89 0 011.9 17.83q0 11.46-3.65 19.62M429.42 4.37a6.18 6.18 0 00-1.61-3.08 4.19 4.19 0 00-2.9-.93 4.65 4.65 0 00-2.54.71c-.74.48-1.57 1-2.51 1.47a8.16 8.16 0 01-3.83.75h-51.12a8.2 8.2 0 01-3.8-.75 28.43 28.43 0 01-2.51-1.47 4.57 4.57 0 00-2.6-.71 4.21 4.21 0 00-2.9.93 6.26 6.26 0 00-1.61 3.08l-4.86 22.55a4.49 4.49 0 00.24 2.8 2.64 2.64 0 002 1.36 3.51 3.51 0 002.43-.29 4 4 0 001.7-2.08 102.74 102.74 0 015.9-12.35 14.61 14.61 0 015.16-5.55 14.17 14.17 0 016.7-1.43h11.31v83.85a3.48 3.48 0 01-.9 2.47 5.18 5.18 0 01-2.68 1.4l-4.65.86c-1.82.52-2.72 1.5-2.72 2.93a2.37 2.37 0 00.86 1.94 4.08 4.08 0 002.64.71h31.65q3.51 0 3.51-2.65c0-1.43-.91-2.41-2.72-2.93l-4.66-.86a5.33 5.33 0 01-2.64-1.4 3.41 3.41 0 01-.93-2.47V9.38h11.31a14.36 14.36 0 016.77 1.43 14.52 14.52 0 015.15 5.55 95.45 95.45 0 015.84 12.35 4.42 4.42 0 001.75 2.08 3.39 3.39 0 002.4.29 2.77 2.77 0 002-1.36 4.12 4.12 0 00.21-2.8zM565.83 97.89a11.6 11.6 0 01-4.3-1.83 12.1 12.1 0 01-2.86-3.19l-19-29.56a33.49 33.49 0 008.24-3.91 26.49 26.49 0 008.68-9.4 25.8 25.8 0 003.08-12.64 29.29 29.29 0 00-5.55-17.58q-5.55-7.69-16.22-12.1t-26-4.41h-32.71a4.4 4.4 0 00-2.72.68 2.35 2.35 0 00-.86 2c0 1.44.93 2.41 2.79 2.94l4.66.86a5.37 5.37 0 012.64 1.39 3.44 3.44 0 01.93 2.48v79.61a3.41 3.41 0 01-.93 2.47 5.38 5.38 0 01-2.64 1.4l-4.66.9c-1.86.52-2.79 1.5-2.79 2.93a2.37 2.37 0 00.86 1.94 4.2 4.2 0 002.72.71h33q3.49 0 3.5-2.65a2.63 2.63 0 00-.57-1.75A4.65 4.65 0 00513 98l-6.37-.86a4.66 4.66 0 01-2.4-1.4 3.72 3.72 0 01-.82-2.47V63.83l.82.29A46.86 46.86 0 00512 66a57.88 57.88 0 008.74.65c1 0 2-.06 3-.14l16.81 27.29a4.26 4.26 0 01.86 2.8q-.21 1-1.86 1.5l-2.65.58a4 4 0 00-1.68.89 1.8 1.8 0 00-.54 1.32c0 1.77 1.2 2.65 3.58 2.65h27.93a4.52 4.52 0 002.79-.71 2.32 2.32 0 00.93-1.94 2.19 2.19 0 00-.79-1.75 8.37 8.37 0 00-3.29-1.25m-47.76-37.24a48.31 48.31 0 01-7.45-.57 38.09 38.09 0 01-6.73-1.65l-.5-.19V8.81h8a34.27 34.27 0 0116.36 3.69 26.28 26.28 0 0110.67 10.16 28.92 28.92 0 013.76 14.79q0 11.25-6.41 17.22t-17.72 6M764 97.6a12.28 12.28 0 01-4.22-1.6 11.12 11.12 0 01-3.26-3.4L723 40.67l22.46-21.84c2.15-2 3.91-3.61 5.3-4.83s2.54-2.16 3.47-2.83a13.62 13.62 0 012.47-1.47A14.42 14.42 0 01759 9a12.22 12.22 0 003.33-1.32 2 2 0 00.82-1.69 2.33 2.33 0 00-.9-2 4.71 4.71 0 00-2.83-.68h-26.2a4.64 4.64 0 00-2.73.68 2.29 2.29 0 00-.92 2 2.37 2.37 0 00.64 1.69 4.77 4.77 0 002.15 1.11l4.51.93a4.88 4.88 0 012.69 1.64 2.71 2.71 0 01.17 2.62 10.78 10.78 0 01-2.57 3.54l-41.58 41V13.61a3.44 3.44 0 01.93-2.48 5.4 5.4 0 012.65-1.39l4.66-.86c1.81-.53 2.71-1.5 2.71-2.94a2.41 2.41 0 00-.82-2 4.21 4.21 0 00-2.71-.65h-31.62a4.27 4.27 0 00-2.65.68 2.38 2.38 0 00-.86 2c0 1.44.91 2.41 2.72 2.94l4.66.86a5.21 5.21 0 012.68 1.39 3.5 3.5 0 01.9 2.48v79.59a3.48 3.48 0 01-.9 2.47 5.22 5.22 0 01-2.68 1.4l-4.66.86c-1.81.52-2.72 1.5-2.72 2.93a2.4 2.4 0 00.86 1.94 4.07 4.07 0 002.65.71h31.08a4 4 0 002.68-.71 2.44 2.44 0 00.83-1.94 2.64 2.64 0 00-.58-1.75 4.6 4.6 0 00-2.15-1.14l-4.36-.86a4.71 4.71 0 01-2.48-1.4 3.72 3.72 0 01-.82-2.47V67.28l15.21-14.78 26 40.09a5.57 5.57 0 011.21 3.15c-.07.76-.66 1.29-1.76 1.57l-4.58.79a3.77 3.77 0 00-2 1 2.49 2.49 0 00-.68 1.78 2.35 2.35 0 00.9 1.94 4.48 4.48 0 002.82.71h31.7a4.68 4.68 0 002.82-.71 2.21 2.21 0 001-1.86 2.58 2.58 0 00-.82-1.94 8.24 8.24 0 00-3.4-1.42M897.83 4a4.08 4.08 0 00-2.61-.72h-25.49a4.12 4.12 0 00-2.58.72 2.29 2.29 0 00-.93 1.93 2.47 2.47 0 00.71 1.8A6.13 6.13 0 00869.65 9l3.94.65a7.25 7.25 0 014.16 2 6.69 6.69 0 011.43 4.12l2.51 45.61q.21 2.87.35 6.16c.1 2.19.19 4.91.29 8.16a22.13 22.13 0 01-2.9 12.57 20.81 20.81 0 01-9.2 8.09 33.85 33.85 0 01-14.47 2.83q-12.32 0-19.29-6.16t-6.63-18.55c0-2.38.12-5 .21-7.8s.24-6 .44-9.45l2.36-43.11A4.54 4.54 0 01834 11a6.38 6.38 0 013.33-1.43l4-.72a5.47 5.47 0 002.69-1.07 2.47 2.47 0 00.75-1.87 2.34 2.34 0 00-.9-1.93 4.1 4.1 0 00-2.61-.72h-33.83a4.24 4.24 0 00-2.65.72 2.31 2.31 0 00-.93 1.93q0 2.29 3.51 3l3.94.65a7.15 7.15 0 013.7 1.54 3.55 3.55 0 011 3.08l-2.34 43.32q-.15 3.64-.36 7.13c-.14 2.31-.26 4.45-.36 6.4s-.16 3.59-.21 4.87A27 27 0 00817 91.76q4.44 6.78 13.36 10.49T852.4 106q12.45 0 20.76-3.91a27.55 27.55 0 0012.39-10.73 28 28 0 003.79-15.65q-.14-3.72-.32-7.16t-.39-7l-2.58-45.4a6.38 6.38 0 011-4.22c.79-1.1 2.3-1.89 4.55-2.37l3.69-.56A5.77 5.77 0 00898 7.81a2.48 2.48 0 00.76-1.87 2.34 2.34 0 00-.9-1.93M1031 97.89a11.53 11.53 0 01-4.3-1.83 12.12 12.12 0 01-2.87-3.19l-19.05-29.56a33.49 33.49 0 008.22-3.91 26.4 26.4 0 008.73-9.38 25.8 25.8 0 003.08-12.64 29.28 29.28 0 00-5.54-17.58q-5.55-7.69-16.22-12.1t-26-4.41h-32.71a4.4 4.4 0 00-2.72.68 2.35 2.35 0 00-.86 2c0 1.44.93 2.41 2.79 2.94l4.66.86a5.4 5.4 0 012.65 1.39 3.47 3.47 0 01.92 2.48v79.59a3.45 3.45 0 01-.92 2.47 5.41 5.41 0 01-2.65 1.4l-4.66.86c-1.86.52-2.79 1.5-2.79 2.93a2.37 2.37 0 00.86 1.94 4.2 4.2 0 002.72.71h33q3.51 0 3.51-2.65a2.69 2.69 0 00-.57-1.75 4.69 4.69 0 00-2.15-1.14l-6.37-.86a4.66 4.66 0 01-2.4-1.4 3.72 3.72 0 01-.82-2.47V63.83l.82.29a47.1 47.1 0 007.77 1.88 57.88 57.88 0 008.74.65c1 0 2-.06 3-.14l16.83 27.29a4.29 4.29 0 01.87 2.8c-.15.67-.77 1.17-1.87 1.5l-2.64.58a4 4 0 00-1.69.89 1.8 1.8 0 00-.54 1.32q0 2.65 3.59 2.65h27.92a4.52 4.52 0 002.79-.71 2.32 2.32 0 00.93-1.94 2.22 2.22 0 00-.78-1.75 8.44 8.44 0 00-3.29-1.25m-47.77-37.24a48.31 48.31 0 01-7.45-.57 38.3 38.3 0 01-6.77-1.65l-.5-.19V8.81h8a34.24 34.24 0 0116.36 3.69 26.37 26.37 0 0110.68 10.16 29 29 0 013.75 14.79q0 11.25-6.41 17.22t-17.72 6M1133.13 8q-10.56-4.65-25.45-4.66h-32.16a4.23 4.23 0 00-2.64.68 2.35 2.35 0 00-.86 2c0 1.44.9 2.41 2.72 2.94l4.65.86a5.17 5.17 0 012.68 1.39 3.5 3.5 0 01.9 2.48v79.54a3.48 3.48 0 01-.9 2.47 5.18 5.18 0 01-2.68 1.4l-4.65.86c-1.82.52-2.72 1.5-2.72 2.93a2.37 2.37 0 00.86 1.94 4 4 0 002.64.71H1110a4 4 0 002.68-.71 2.43 2.43 0 00.82-1.94 2.77 2.77 0 00-.68-2 3.68 3.68 0 00-2.25-.93l-7.23-.86a4.24 4.24 0 01-2.68-1.33 3.74 3.74 0 01-.9-2.54V66.6c1.24.42 2.51.81 3.86 1.14a59.13 59.13 0 0014 1.57 48.21 48.21 0 0019.65-3.72 30.18 30.18 0 0013-10.45 27.42 27.42 0 004.62-15.9 31.72 31.72 0 00-5.63-18.55q-5.56-8.08-16.13-12.69m2 44a20.63 20.63 0 01-8.67 8.37 27.5 27.5 0 01-12.85 2.87 45.3 45.3 0 01-7.48-.61 38.28 38.28 0 01-6.41-1.61V9.1h7.51a34.6 34.6 0 0116.55 3.72 26.17 26.17 0 0110.7 10.38 31.18 31.18 0 013.76 15.61 26.46 26.46 0 01-3.1 13.19M1224.61 11.13a5.35 5.35 0 012.57-1.39l4.73-.86c1.81-.53 2.72-1.5 2.72-2.94a2.39 2.39 0 00-.83-2 4.23 4.23 0 00-2.68-.68h-31.65a4.4 4.4 0 00-2.72.68 2.38 2.38 0 00-.86 2c0 1.44.93 2.41 2.79 2.94l4.66.86a5.4 5.4 0 012.65 1.39 3.44 3.44 0 01.93 2.48v79.62a3.41 3.41 0 01-.93 2.47 5.41 5.41 0 01-2.65 1.4l-4.66.86c-1.86.52-2.79 1.5-2.79 2.93a2.4 2.4 0 00.86 1.94 4.26 4.26 0 002.72.71h31.65a4.09 4.09 0 002.68-.71 2.41 2.41 0 00.83-1.94c0-1.43-.91-2.41-2.72-2.93l-4.73-.86a5.36 5.36 0 01-2.57-1.4 3.38 3.38 0 01-.94-2.47V13.61a3.4 3.4 0 01.94-2.48M1367.6 97.82a7.35 7.35 0 01-3.86-2 11.61 11.61 0 01-2.3-4.4l-26.56-78.32a4.68 4.68 0 01-.25-3c.26-.6 1.09-1 2.47-1.32a6 6 0 002.65-1.15 2.38 2.38 0 00.79-1.86 2.19 2.19 0 00-.9-1.83 4.73 4.73 0 00-2.83-.68h-29.72a4.74 4.74 0 00-2.79.68 2.23 2.23 0 00-.93 1.9 2.27 2.27 0 00.79 1.72 7.19 7.19 0 002.84 1.32c1.72.43 2.74 1 3 1.75s.18 2-.4 3.69l-25.2 75.12a22.46 22.46 0 01-2.26 5.44 6.79 6.79 0 01-3.12 2.36l-2.72.93a5.94 5.94 0 00-2.11 1.26 2.23 2.23 0 00-.54 1.54 2.27 2.27 0 00.9 1.86 4.43 4.43 0 002.76.71h22.19a4.44 4.44 0 002.8-.71 2.39 2.39 0 00.85-1.94 2 2 0 00-.67-1.64 6 6 0 00-2.12-1l-4.8-.86a9.12 9.12 0 01-3.18-1.8 3.55 3.55 0 01-1-2.68 14.18 14.18 0 01.86-4.26l6.28-18.83h38.16l7.4 22.12a13.07 13.07 0 01.83 3.83c0 .79-.66 1.33-1.9 1.62l-5.08.78a5.36 5.36 0 00-2.12 1.08 2.16 2.16 0 00-.68 1.64 2.35 2.35 0 00.9 1.94 4.41 4.41 0 002.76.71h28.5a4.59 4.59 0 002.79-.71 2.32 2.32 0 00.93-1.94 2.38 2.38 0 00-.68-1.75 7.1 7.1 0 00-2.69-1.32m-67.07-34.16l17-51 17 51zM1471.36 5a6.67 6.67 0 00-1.39-2.9 2.77 2.77 0 00-2-.82 2.45 2.45 0 00-2.51 1.54c-.43 1-.82 2-1.18 3a2.07 2.07 0 01-2.11 1.51 9.15 9.15 0 01-4.26-1.51 43.25 43.25 0 00-6.91-3 34.1 34.1 0 00-11-1.5 36.45 36.45 0 00-16.44 3.51 26.78 26.78 0 00-11 9.77 27.14 27.14 0 00-3.93 14.72A30.25 30.25 0 001411.5 43a28.48 28.48 0 009.38 10.53 66.77 66.77 0 0017.19 8.23q10.74 3.66 16.29 7.13c3.69 2.32 6.22 4.71 7.55 7.2a16.76 16.76 0 012 8.09 15.25 15.25 0 01-4.59 11.35c-3 2.89-7.19 4.33-12.53 4.33a29.64 29.64 0 01-11-2.11 30.45 30.45 0 01-10.14-6.77 45 45 0 01-8.55-12.32 4.64 4.64 0 00-1.83-2.11 3.23 3.23 0 00-2.47-.11 3.6 3.6 0 00-1.86 1.47 3 3 0 00-.29 2.26l5.3 22.55a4.8 4.8 0 001.11 2.4 2.64 2.64 0 002 .76 2.31 2.31 0 001.93-.94 10.82 10.82 0 001.29-2.18 11.1 11.1 0 011.29-2.18 2.31 2.31 0 011.93-.93 10.4 10.4 0 014 1.53 49 49 0 007.38 3.12 33.19 33.19 0 0010.84 1.58q9.74 0 16.51-3.62a25.43 25.43 0 0013.93-23 27.38 27.38 0 00-2.72-12.71 27.93 27.93 0 00-9.31-10.1 78.73 78.73 0 00-17.62-8.63 77.8 77.8 0 01-15.61-7.44q-5.45-3.66-7.52-7.56a17.54 17.54 0 01-2.08-8.34q0-7.67 4.91-12.35t13.07-4.69a29.32 29.32 0 0111.17 2.22 31.4 31.4 0 0110.42 7.27 51.78 51.78 0 019.2 13.71 4.2 4.2 0 001.79 2 3.29 3.29 0 004.37-1.62 3.58 3.58 0 00.07-2.72zM1599.68 75.15a2.33 2.33 0 00-1.93-1.25 3.53 3.53 0 00-2.37.22 3.44 3.44 0 00-1.57 1.93l-2.22 6a56.88 56.88 0 01-3.76 8 16.57 16.57 0 01-4 4.76 12.2 12.2 0 01-5 2.29 31 31 0 01-6.55.61h-33.07l56.64-86.57a15.71 15.71 0 001.39-2.61 5.88 5.88 0 00.47-2.12 2.84 2.84 0 00-1-2.22 4.27 4.27 0 00-2.9-.86h-52.63a6.93 6.93 0 01-3.55-.82c-.92-.55-1.78-1.1-2.57-1.65a4.44 4.44 0 00-2.54-.82 3.89 3.89 0 00-2.87 1.07 7.26 7.26 0 00-1.65 3.4l-4.29 20.27a4.22 4.22 0 00.32 3 2.81 2.81 0 002.11 1.32 3.72 3.72 0 002.4-.35 4.6 4.6 0 001.9-2.22l2.08-5.59a23.74 23.74 0 013.89-7 12.85 12.85 0 015-3.65 17 17 0 016.31-1.11h30.42L1521.27 96a14.5 14.5 0 00-1.28 2.43 5.37 5.37 0 00-.44 2.08 2.75 2.75 0 00.94 2.18 4.33 4.33 0 002.93.82h58.22a8.84 8.84 0 013.72.65c.91.43 1.73.86 2.47 1.29a4.69 4.69 0 002.4.64 3.73 3.73 0 002.9-1.07 7.23 7.23 0 001.47-3.15l5.3-24.14a4.25 4.25 0 00-.22-2.61"/><path class="cls-2" d="M272.82 182.59h-27.29v19.87h26.49v7.02h-26.49v25.99h27.29v7.02h-34.71v-66.92h34.71v7.02zM306.74 200.85l12.44 28.1 12.44-28.1h8.03l-20.47 44.35-20.47-44.35h8.03zM404.27 231.86a25.19 25.19 0 01-5.13 6.72 20.19 20.19 0 01-13.84 5.11c-10 0-20.57-6.32-20.57-21.77 0-12.44 7.63-22.07 20.17-22.07 8.13 0 13.24 4 15.75 7.62s4.12 10.14 3.91 15.66h-32.4c.1 8.62 6 14.14 13.24 14.14a12.65 12.65 0 008.53-3 16.54 16.54 0 004.31-5.72zm-7.13-14.75c-1.21-6.52-6.12-10.84-12.24-10.84s-11.14 4.62-12.24 10.84zM435.68 200.85h7.22v4.52c.7-1.11 3.81-5.52 9.43-5.52a15.3 15.3 0 016.42 1.7l-3.42 6.53a7.36 7.36 0 00-4.21-1.41 7 7 0 00-5.81 2.61c-1.21 1.61-2.41 4.41-2.41 11.24v22h-7.22zM501.69 238.58l-19.16-37.73h8.22l14.76 29.8 13.54-29.8h8.03l-30.6 64.71h-8.03l13.24-26.98zM586.68 169.35h7.22v73.14h-7.22v-5.82a17.56 17.56 0 01-14.25 7c-10.53 0-20.27-7.42-20.27-22.07 0-14.35 9.63-21.77 20.27-21.77a17.23 17.23 0 0114.25 6.92zm-27.09 52.27c0 8.93 5 15.65 13.64 15.65 8.83 0 13.85-7.32 13.85-15.55 0-10.73-7.43-15.45-13.85-15.45-7.12 0-13.64 5.22-13.64 15.35M659.52 200.85h7.22v41.64h-7.22v-5.82a17.56 17.56 0 01-14.24 7c-10.54 0-20.28-7.42-20.28-22.07 0-14.35 9.64-21.77 20.28-21.77a17.21 17.21 0 0114.24 6.92zm-27.09 20.77c0 8.93 5 15.65 13.64 15.65 8.84 0 13.85-7.32 13.85-15.55 0-10.73-7.43-15.45-13.85-15.45-7.12 0-13.64 5.22-13.64 15.35M713.6 238.58l-19.16-37.73h8.23l14.74 29.8 13.55-29.8h8.02l-30.6 64.71h-8.02l13.24-26.98zM822.67 175.57c4.51 0 11.24.3 16.25 3.71 3.91 2.61 7.33 7.73 7.33 14.85 0 10.24-6.73 17.76-16.86 18.46l21.27 29.9h-9l-20.37-29.3h-1.9v29.3h-7.43v-66.92zm-3.31 31h4.72c9.22 0 14.74-4.41 14.74-12.24 0-3.71-1.1-7.42-5.32-9.83-3-1.7-6.42-1.91-9.63-1.91h-4.51zM915.48 231.86a25.15 25.15 0 01-5.12 6.72 20.21 20.21 0 01-13.84 5.11c-10 0-20.57-6.32-20.57-21.77 0-12.44 7.63-22.07 20.17-22.07 8.12 0 13.24 4 15.74 7.62s4.12 10.14 3.92 15.66h-32.41c.1 8.62 6 14.14 13.25 14.14a12.69 12.69 0 008.53-3 16.66 16.66 0 004.31-5.72zm-7.12-14.75c-1.21-6.52-6.13-10.84-12.24-10.84s-11.14 4.62-12.25 10.84zM964 210.48a6.39 6.39 0 00-5.82-4.21c-2.6 0-5 1.51-5 4.72 0 3 2 3.91 6.73 5.91 6 2.51 8.83 4.42 10.43 6.43a9.82 9.82 0 012.21 6.72c0 8.73-6.32 13.64-14.35 13.64a14.88 14.88 0 01-14.54-10.63l6.22-2.61c.8 2.21 3.21 6.82 8.43 6.82a6.45 6.45 0 006.81-6.62c0-3.91-2.81-5.22-6.71-6.92-5-2.21-8.23-3.81-10.14-6.12a9.08 9.08 0 01-1.9-6.12c0-7.32 5.11-11.64 12.13-11.64 2.21 0 8.13.4 11.44 7.53zM1005.88 180a5.12 5.12 0 11-5.11 5.12 5.14 5.14 0 015.11-5.12m3.62 62.51h-7.22v-41.66h7.22zM1043.21 169.35h7.22v73.14h-7.22zM1087.76 180a5.12 5.12 0 11-5.12 5.12 5.14 5.14 0 015.12-5.12m3.61 62.51h-7.22v-41.66h7.22zM1162 231.86a25.19 25.19 0 01-5.13 6.72 20.19 20.19 0 01-13.84 5.11c-10 0-20.57-6.32-20.57-21.77 0-12.44 7.63-22.07 20.17-22.07 8.13 0 13.24 4 15.75 7.62s4.12 10.14 3.91 15.66h-32.4c.1 8.62 6 14.14 13.24 14.14a12.65 12.65 0 008.53-3 16.54 16.54 0 004.31-5.72zm-7.13-14.75c-1.21-6.52-6.12-10.84-12.24-10.84s-11.14 4.62-12.24 10.84zM1193.42 200.85h7.22v4.82a14.65 14.65 0 0111.93-5.82c4.92 0 9.44 2 11.94 5.72 2.11 3.11 2.42 6.52 2.42 11.14v25.78h-7.23V216.9c0-2.5-.2-5.41-1.9-7.62a8.18 8.18 0 00-6.83-3 9.09 9.09 0 00-7.32 3.21c-2.81 3.31-3 8.23-3 11.24v21.77h-7.22zM1293.24 212.49a16.79 16.79 0 00-13-6.22c-7.72 0-14.74 5.42-14.74 15.55s7.22 15.45 14.64 15.45a17.73 17.73 0 0013.45-6.52v8.63a22.25 22.25 0 01-13.25 4.31c-12.94 0-22.27-9.23-22.27-21.77 0-12.74 9.43-22.07 22.27-22.07a22.07 22.07 0 0112.94 4zM1361.57 231.86a24.9 24.9 0 01-5.11 6.72 20.21 20.21 0 01-13.85 5.11c-10 0-20.57-6.32-20.57-21.77 0-12.44 7.63-22.07 20.17-22.07 8.13 0 13.24 4 15.75 7.62s4.11 10.14 3.91 15.66h-32.4c.1 8.62 6 14.14 13.24 14.14a12.65 12.65 0 008.53-3 16.42 16.42 0 004.31-5.72zm-7.12-14.75c-1.2-6.52-6.12-10.84-12.24-10.84s-11.13 4.62-12.24 10.84z"/></g></g></svg></a><button class="zamknij" aria-label="Zamknij menu">&times;</button></div>
+ <nav aria-label="Menu mobilne">
+  <a href="#terminy" class="akt">Wyjazdy i warsztaty</a>
+  <a href="#sciezki">Joga we Wrocławiu</a>
+  <a href="#sciezki">Kursy online</a>
+  <a href="#sciezki">Coaching</a>
+  <a href="#sciezki">Dla firm</a>
+  <a href="#omnie">O mnie</a>
+  <a href="#kontakt">Kontakt</a>
+ </nav>
+ <a class="btn btn-t" href="tel:+48502192755">Zadzwoń: 502 192 755</a>
+</div>
+
+<main>
+<section class="hero">
+ <picture><source media="(max-aspect-ratio:1/1)" srcset="img/hero-m-560.webp 560w, img/hero-m-853.webp 853w" sizes="100vw"><img src="img/hero-1920.webp" srcset="img/hero-640.webp 640w, img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-1920.webp 1920w" sizes="100vw" width="1920" height="1280" alt="Uczestnicy wyjazdu z Piotrem Kurpiaszem na łące o wschodzie słońca" fetchpriority="high"></picture>
+ <div class="wrap">
+  <div class="rytm" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+  <h1>Joga, oddech i coaching we Wrocławiu. <em>Odporność z małych, codziennych kroków.</em></h1>
+  <p class="lead">Wspieram ludzi i organizacje w dbaniu o ciało, umysł i dobrostan: zajęcia ashtanga jogi, techniki oddechowe, coaching, wyjazdy i programy wellbeing dla firm.</p>
+  <div class="akcje">
+   <a class="btn btn-t" href="#terminy">Najbliższe wyjazdy i warsztaty</a>
+   <a class="btn btn-o" href="tel:+48502192755">Zadzwoń: 502 192 755</a>
+  </div>
+ </div>
+</section>
+
+<section class="terminy" id="terminy">
+ <div class="wrap">
+  <div class="glowa">
+   <div>
+    <div class="rytm" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+    <h2>Najbliższe terminy</h2>
+    <p>Weekendy z praktyką, wieczory z oddechem i dźwiękiem, wyjazdy z jogą w ciszy natury.</p>
+   </div>
+   <a class="link" href="#kontakt">Zapytaj o miejsce</a>
+  </div>
+  <div class="karty">
+   <article class="karta">
+    <div class="foto"><img src="img/ashtanga-600.webp" srcset="img/ashtanga-600.webp 600w, img/ashtanga-1000.webp 1000w" sizes="(max-width:640px) 82vw, 33vw" width="600" height="400" loading="lazy" alt="Praktyka ashtanga jogi w studiu"></div>
+    <div class="data">12-13 grudnia 2026, Wrocław</div>
+    <h3>Beyond the basics. Ashtanga Weekend Workshops</h3>
+    <p>Ustabilizuj i wzmocnij swoją praktykę na macie. Weekend z ashtangą dla osób, które znają podstawy jogi.</p>
+   </article>
+   <article class="karta">
+    <div class="foto"><img src="img/dzwieki-600.webp" srcset="img/dzwieki-600.webp 600w, img/dzwieki-1000.webp 1000w" sizes="(max-width:640px) 82vw, 33vw" width="600" height="400" loading="lazy" alt="Misy dźwiękowe podczas Breath and Sound Ceremony"></div>
+    <div class="data">13 grudnia 2026, Wrocław</div>
+    <h3>Reset we Wrocławiu. Breath &amp; Sound Ceremony</h3>
+    <p>Odpocznij i zbalansuj układ nerwowy: techniki oddechowe, mindfulness i ceremonia dźwięków.</p>
+   </article>
+   <article class="karta">
+    <div class="foto"><img src="img/las-600.webp" srcset="img/las-600.webp 600w, img/las-1000.webp 1000w" sizes="(max-width:640px) 82vw, 33vw" width="600" height="380" loading="lazy" alt="Las we mgle o świcie"></div>
+    <div class="data">30 grudnia 2026 - 3 stycznia 2027</div>
+    <h3>Sylwester z jogą w Borach Tucholskich</h3>
+    <p>Praktyka ashtanga jogi, medytacje i techniki oddechowe w ośrodku nad jeziorem.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="sciezki" id="sciezki">
+ <div class="wrap">
+  <div class="intro">
+   <h2>Cztery drogi do tego samego celu</h2>
+   <p>Ciało i umysł, jednostka i organizacja, online i w realu. Znajdziemy formę, która jest dostępna i przyniesie najlepsze efekty.</p>
+  </div>
+  <div class="lista">
+   <article class="sc">
+    <div class="foto"><img src="img/studio-600.webp" width="600" height="400" loading="lazy" alt="Zajęcia w Everyday Yoga Studio"></div>
+    <div class="tresc">
+     <div class="rytm" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+     <h3>Joga we Wrocławiu</h3>
+     <p>Ashtanga joga w Everyday Yoga Studio przy placu Teatralnym 3: Mysore, zajęcia prowadzone, kursy dla początkujących i zajęcia tematyczne.</p>
+     <a class="link" href="#kontakt">Grafik i zapisy</a>
+    </div>
+   </article>
+   <article class="sc">
+    <div class="foto"><img src="img/oddech-600.webp" width="600" height="336" loading="lazy" alt="Ćwiczenie oddechowe na macie"></div>
+    <div class="tresc">
+     <div class="rytm" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+     <h3>Kursy online</h3>
+     <p>Praktykuj, kiedy ci wygodnie. Nagrane kursy jogi i oddechu ułatwiają wejście w praktykę i utrzymanie jej bez dojazdów.</p>
+     <a class="link" href="#kontakt">Znajdź swój kurs</a>
+    </div>
+   </article>
+   <article class="sc">
+    <div class="foto"><img src="img/coaching-600.webp" width="600" height="385" loading="lazy" alt="Piotr Kurpiasz podczas sesji"></div>
+    <div class="tresc">
+     <div class="rytm" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+     <h3>Coaching</h3>
+     <p>Zmiana pracy, wypalenie, potrzeba wzmocnienia odporności psychicznej. Coaching, mentoring i sesje feedbackowe dobrane do sytuacji.</p>
+     <a class="link" href="#kontakt">Umów spotkanie</a>
+    </div>
+   </article>
+   <article class="sc">
+    <div class="foto"><img src="img/firmy-600.webp" width="600" height="402" loading="lazy" alt="Warsztat dla zespołu prowadzony przez Piotra Kurpiasza"></div>
+    <div class="tresc">
+     <div class="rytm" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+     <h3>Corporate wellbeing</h3>
+     <p>Stres, energia, koncentracja, zmiana. Warsztaty i programy dla zespołów z biznesu, NGO i sektora publicznego, stacjonarnie i online.</p>
+     <a class="link" href="#kontakt">Porozmawiajmy o zespole</a>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="idea">
+ <div class="wrap">
+  <div>
+   <div class="rytm" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+   <blockquote>Codzienne, małe, powtarzalne kroki. <em>Ich suma sprawia, że lepiej radzisz sobie ze stresem.</em></blockquote>
+   <p class="podpis">Everyday Resilience, filozofia działania Piotra Kurpiasza</p>
+   <div class="kroki">
+    <div><b>Ciało</b><span>Siła, mobilność i świadomość ciała na macie.</span></div>
+    <div><b>Oddech</b><span>Pranajama i techniki, które uspokajają układ nerwowy.</span></div>
+    <div><b>Umysł</b><span>Mindfulness, koncentracja i spokojna głowa w zmianie.</span></div>
+   </div>
+  </div>
+  <figure><img src="img/bakasana-600.webp" srcset="img/bakasana-600.webp 600w, img/bakasana-1000.webp 1000w" sizes="(max-width:980px) 92vw, 46vw" width="600" height="477" loading="lazy" alt="Piotr Kurpiasz w pozycji kruka (bakasana)"></figure>
+ </div>
+</section>
+
+<section class="omnie" id="omnie">
+ <div class="wrap">
+  <div class="foto"><img src="img/piotr-600.webp" srcset="img/piotr-600.webp 600w, img/piotr-1000.webp 1000w" sizes="(max-width:980px) 92vw, 42vw" width="600" height="400" loading="lazy" alt="Piotr Kurpiasz"></div>
+  <div>
+   <div class="rytm" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+   <h2>Cześć, jestem Piotr</h2>
+   <p>Od 2009 roku wspieram ludzi i organizacje w rozwoju: jako coach, facylitator, trener biznesu i nauczyciel jogi. Od 2019 roku pod własnym szyldem Everyday Resilience łączę potrzeby biznesu z dbaniem o dobrostan.</p>
+   <ul class="fakty">
+    <li>Nauczyciel autoryzowany przez Sharatha Joisa w Mysore (Indie) do nauczania 1 serii ashtanga jogi</li>
+    <li>Praca z dużym biznesem, lokalnymi firmami, NGO i sektorem publicznym</li>
+    <li>Zajęcia we Wrocławiu, online oraz wyjazdy w Polsce i za granicą</li>
+   </ul>
+   <p class="zaufali"><b>Zaufali mi m.in.:</b> Colliers International, Fortum, HP, Grupa Selena, Young Skilled, DPIiN</p>
+  </div>
+ </div>
+</section>
+
+<section class="opinie">
+ <div class="wrap">
+  <div class="glowa">
+   <div>
+    <div class="rytm" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+    <h2>Co mówią uczestnicy</h2>
+   </div>
+   <div class="strzalki"><button data-k="-1" aria-label="Poprzednia opinia">&larr;</button><button data-k="1" aria-label="Następna opinia">&rarr;</button></div>
+  </div>
+ </div>
+ <div class="tor" id="tor">
+   <figure class="op"><p>„Piotr jako prowadzący to nie tylko zaangażowany profesjonalista w swojej dziedzinie, ale wspaniały człowiek, życzliwy, otwarty, z poczuciem humoru.”</p><figcaption><b>Agnieszka</b><span>uczestniczka wyjazdu</span></figcaption></figure>
+   <figure class="op"><p>„Dzięki za warsztat, bardzo mi był teraz potrzebny i już wiem, że dzięki niemu jeszcze lepiej będę zarządzał procesem zmiany.”</p><figcaption><b>Kamil</b><span>uczestnik warsztatu online</span></figcaption></figure>
+   <figure class="op"><p>„Pierwszy nasz urlop, z którego wróciliśmy naprawdę wypoczęci i naładowani na codzienną gonitwę.”</p><figcaption><b>Kamila</b><span>wyjazd z jogą dla rodzin z dziećmi</span></figcaption></figure>
+   <figure class="op"><p>„Piotr pokazał mi, że z kontuzją kolana też można. Nie spodziewałam się, że efekty pracy tak szybko zobaczę.”</p><figcaption><b>Magda</b><span>uczestniczka zajęć jogi</span></figcaption></figure>
+   <figure class="op"><p>„Program coachingowy, który z nim zrobiłam, pomógł mi poukładać wiele spraw. Gorąco polecam.”</p><figcaption><b>Olga</b><span>klientka, coaching</span></figcaption></figure>
+   <figure class="op"><p>„Ashtanga bez spiny, z uśmiechem i na luzie. Super atmosfera!”</p><figcaption><b>Agata</b><span>kurs dla początkujących</span></figcaption></figure>
+ </div>
+</section>
+
+<section class="galeria" aria-label="Galeria">
+ <div class="wrap glowa" style="margin-bottom:30px"><div><div class="rytm" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><h2>Z mat, łąk i wyjazdów</h2></div></div>
+ <div class="gal" id="gal">
+  <img src="img/g1-800.webp" width="800" height="533" loading="lazy" alt="Grupa podczas powitania słońca na wyjeździe">
+  <img src="img/g2-800.webp" width="800" height="533" loading="lazy" alt="Joga w parku pod drzewami">
+  <img src="img/g3-800.webp" width="800" height="533" loading="lazy" alt="Uczestnicy wyjazdu idą przez łąkę">
+  <img src="img/g4-800.webp" width="800" height="522" loading="lazy" alt="Praktyka jogi w pałacowej sali">
+  <img src="img/g5-800.webp" width="800" height="533" loading="lazy" alt="Asysta w pozycji w Everyday Yoga Studio">
+  <img src="img/g6-800.webp" width="800" height="533" loading="lazy" alt="Ceremonia dźwięków z misami">
+  <img src="img/g7-800.webp" width="800" height="510" loading="lazy" alt="Odpoczynek na tarasie podczas wyjazdu">
+  <img src="img/g8-800.webp" width="800" height="451" loading="lazy" alt="Joga w drewnianej sali">
+  <img src="img/g9-800.webp" width="800" height="533" loading="lazy" alt="Medytacja w studiu">
+ </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+ <div class="wrap">
+  <div>
+   <div class="rytm" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+   <h2>Zrób pierwszy krok</h2>
+   <p class="opis">Szukasz wyjazdu lub warsztatu, coachingu, zajęć jogi albo działań wellbeing dla firmy? Napisz lub zadzwoń, porozmawiamy o tym, jak mogę cię wesprzeć.</p>
+   <div class="dane">
+    <a href="tel:+48502192755"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span>502 192 755<small>telefon</small></span></a>
+    <a href="mailto:kontakt@piotrkurpiasz.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg><span>kontakt@piotrkurpiasz.com<small>e-mail</small></span></a>
+    <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Everyday Yoga Studio, Plac Teatralny 3, 50-529 Wrocław<small>zajęcia stacjonarne</small></span></div>
+   </div>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.info').textContent='To podgląd: formularz zacznie wysyłać wiadomości na docelowej stronie.'">
+   <label>Imię i nazwisko<input name="imie" autocomplete="name" required></label>
+   <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+   <label>Czego szukasz?<select name="temat"><option>Wyjazd lub warsztat</option><option>Zajęcia jogi we Wrocławiu</option><option>Kurs online</option><option>Coaching</option><option>Wellbeing dla firmy</option></select></label>
+   <label>Wiadomość<textarea name="tresc"></textarea></label>
+   <label class="zgoda"><input type="checkbox" required> Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na wiadomość.</label>
+   <button class="btn btn-t" type="submit">Wyślij wiadomość</button>
+   <p class="info" aria-live="polite"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="stopka">
+ <div class="wrap">
+  <div class="marka">
+   <a class="logo" href="#" aria-label="Piotr Kurpiasz"><svg role="img" aria-label="Piotr Kurpiasz - Everyday Resilience" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 265.56"><g><g><path class="cls-1" d="M61.12 8Q50.56 3.3 35.66 3.29H3.51A4.25 4.25 0 00.86 4 2.38 2.38 0 000 6c0 1.38.9 2.35 2.72 2.88l4.65.86a5.16 5.16 0 012.69 1.39 3.5 3.5 0 01.9 2.48v79.62a3.48 3.48 0 01-.9 2.47 5.17 5.17 0 01-2.69 1.4l-4.65.9C.9 98.48 0 99.46 0 100.89a2.4 2.4 0 00.86 1.94 4.05 4.05 0 002.65.71H38a4.09 4.09 0 002.69-.71 2.46 2.46 0 00.82-1.94 2.77 2.77 0 00-.68-2 3.71 3.71 0 00-2.3-.89l-7.24-.86a4.24 4.24 0 01-2.68-1.33 3.74 3.74 0 01-.9-2.54V66.6c1.24.42 2.51.81 3.87 1.14a59.07 59.07 0 0014 1.57 48.28 48.28 0 0019.65-3.72 30.09 30.09 0 0013-10.45 27.42 27.42 0 004.62-15.9 31.72 31.72 0 00-5.55-18.55Q71.68 12.61 61.12 8m2 44a20.63 20.63 0 01-8.67 8.37 27.46 27.46 0 01-12.84 2.87 45.42 45.42 0 01-7.49-.61A38.52 38.52 0 0127.71 61V9.1h7.52a34.58 34.58 0 0116.54 3.72A26.26 26.26 0 0162.48 23.2a31.29 31.29 0 013.76 15.61A26.36 26.36 0 0163.12 52M152.59 11.13a5.34 5.34 0 012.58-1.39l4.73-.86c1.81-.53 2.72-1.5 2.72-2.94a2.44 2.44 0 00-.82-2 4.26 4.26 0 00-2.69-.68h-31.65a4.4 4.4 0 00-2.72.68 2.38 2.38 0 00-.86 2c0 1.44.93 2.41 2.79 2.94l4.65.86a5.36 5.36 0 012.68 1.39 3.4 3.4 0 01.94 2.48v79.62a3.38 3.38 0 01-.94 2.47 5.37 5.37 0 01-2.65 1.4l-4.65.86c-1.86.52-2.79 1.5-2.79 2.93a2.4 2.4 0 00.86 1.94 4.26 4.26 0 002.72.71h31.65a4.13 4.13 0 002.69-.71 2.46 2.46 0 00.82-1.94c0-1.43-.91-2.41-2.72-2.93l-4.73-.86a5.35 5.35 0 01-2.58-1.4 3.41 3.41 0 01-.93-2.47V13.61a3.44 3.44 0 01.93-2.48M292.8 15.86a46.6 46.6 0 00-16-11 56.75 56.75 0 00-41.17-.07 46.1 46.1 0 00-15.9 10.82A48.64 48.64 0 00209.41 32a58.24 58.24 0 00-3.61 20.88 60.41 60.41 0 003.65 21.41 49.87 49.87 0 0010.34 16.86 46.39 46.39 0 0015.94 11 52.1 52.1 0 0020.48 3.9 53.93 53.93 0 0020.69-3.83 45.89 45.89 0 0016-10.81A48.67 48.67 0 00303.15 75a58.41 58.41 0 003.61-20.83 61.31 61.31 0 00-3.61-21.41 49.22 49.22 0 00-10.35-16.9m-6.87 67.06a28.92 28.92 0 01-10.25 12.57 27.07 27.07 0 01-15.39 4.4 26.29 26.29 0 01-11.74-2.75 34.09 34.09 0 01-10.21-7.88 51.5 51.5 0 01-8-12.14 69.49 69.49 0 01-5.26-15.47 83.08 83.08 0 01-1.86-17.9q0-11.39 3.65-19.54a28.7 28.7 0 0110.2-12.54 26.81 26.81 0 0115.2-4.37 26.08 26.08 0 0111.81 2.8 35.26 35.26 0 0110.24 7.9 50.43 50.43 0 018.06 12 69.85 69.85 0 015.3 15.43 80.89 80.89 0 011.9 17.83q0 11.46-3.65 19.62M429.42 4.37a6.18 6.18 0 00-1.61-3.08 4.19 4.19 0 00-2.9-.93 4.65 4.65 0 00-2.54.71c-.74.48-1.57 1-2.51 1.47a8.16 8.16 0 01-3.83.75h-51.12a8.2 8.2 0 01-3.8-.75 28.43 28.43 0 01-2.51-1.47 4.57 4.57 0 00-2.6-.71 4.21 4.21 0 00-2.9.93 6.26 6.26 0 00-1.61 3.08l-4.86 22.55a4.49 4.49 0 00.24 2.8 2.64 2.64 0 002 1.36 3.51 3.51 0 002.43-.29 4 4 0 001.7-2.08 102.74 102.74 0 015.9-12.35 14.61 14.61 0 015.16-5.55 14.17 14.17 0 016.7-1.43h11.31v83.85a3.48 3.48 0 01-.9 2.47 5.18 5.18 0 01-2.68 1.4l-4.65.86c-1.82.52-2.72 1.5-2.72 2.93a2.37 2.37 0 00.86 1.94 4.08 4.08 0 002.64.71h31.65q3.51 0 3.51-2.65c0-1.43-.91-2.41-2.72-2.93l-4.66-.86a5.33 5.33 0 01-2.64-1.4 3.41 3.41 0 01-.93-2.47V9.38h11.31a14.36 14.36 0 016.77 1.43 14.52 14.52 0 015.15 5.55 95.45 95.45 0 015.84 12.35 4.42 4.42 0 001.75 2.08 3.39 3.39 0 002.4.29 2.77 2.77 0 002-1.36 4.12 4.12 0 00.21-2.8zM565.83 97.89a11.6 11.6 0 01-4.3-1.83 12.1 12.1 0 01-2.86-3.19l-19-29.56a33.49 33.49 0 008.24-3.91 26.49 26.49 0 008.68-9.4 25.8 25.8 0 003.08-12.64 29.29 29.29 0 00-5.55-17.58q-5.55-7.69-16.22-12.1t-26-4.41h-32.71a4.4 4.4 0 00-2.72.68 2.35 2.35 0 00-.86 2c0 1.44.93 2.41 2.79 2.94l4.66.86a5.37 5.37 0 012.64 1.39 3.44 3.44 0 01.93 2.48v79.61a3.41 3.41 0 01-.93 2.47 5.38 5.38 0 01-2.64 1.4l-4.66.9c-1.86.52-2.79 1.5-2.79 2.93a2.37 2.37 0 00.86 1.94 4.2 4.2 0 002.72.71h33q3.49 0 3.5-2.65a2.63 2.63 0 00-.57-1.75A4.65 4.65 0 00513 98l-6.37-.86a4.66 4.66 0 01-2.4-1.4 3.72 3.72 0 01-.82-2.47V63.83l.82.29A46.86 46.86 0 00512 66a57.88 57.88 0 008.74.65c1 0 2-.06 3-.14l16.81 27.29a4.26 4.26 0 01.86 2.8q-.21 1-1.86 1.5l-2.65.58a4 4 0 00-1.68.89 1.8 1.8 0 00-.54 1.32c0 1.77 1.2 2.65 3.58 2.65h27.93a4.52 4.52 0 002.79-.71 2.32 2.32 0 00.93-1.94 2.19 2.19 0 00-.79-1.75 8.37 8.37 0 00-3.29-1.25m-47.76-37.24a48.31 48.31 0 01-7.45-.57 38.09 38.09 0 01-6.73-1.65l-.5-.19V8.81h8a34.27 34.27 0 0116.36 3.69 26.28 26.28 0 0110.67 10.16 28.92 28.92 0 013.76 14.79q0 11.25-6.41 17.22t-17.72 6M764 97.6a12.28 12.28 0 01-4.22-1.6 11.12 11.12 0 01-3.26-3.4L723 40.67l22.46-21.84c2.15-2 3.91-3.61 5.3-4.83s2.54-2.16 3.47-2.83a13.62 13.62 0 012.47-1.47A14.42 14.42 0 01759 9a12.22 12.22 0 003.33-1.32 2 2 0 00.82-1.69 2.33 2.33 0 00-.9-2 4.71 4.71 0 00-2.83-.68h-26.2a4.64 4.64 0 00-2.73.68 2.29 2.29 0 00-.92 2 2.37 2.37 0 00.64 1.69 4.77 4.77 0 002.15 1.11l4.51.93a4.88 4.88 0 012.69 1.64 2.71 2.71 0 01.17 2.62 10.78 10.78 0 01-2.57 3.54l-41.58 41V13.61a3.44 3.44 0 01.93-2.48 5.4 5.4 0 012.65-1.39l4.66-.86c1.81-.53 2.71-1.5 2.71-2.94a2.41 2.41 0 00-.82-2 4.21 4.21 0 00-2.71-.65h-31.62a4.27 4.27 0 00-2.65.68 2.38 2.38 0 00-.86 2c0 1.44.91 2.41 2.72 2.94l4.66.86a5.21 5.21 0 012.68 1.39 3.5 3.5 0 01.9 2.48v79.59a3.48 3.48 0 01-.9 2.47 5.22 5.22 0 01-2.68 1.4l-4.66.86c-1.81.52-2.72 1.5-2.72 2.93a2.4 2.4 0 00.86 1.94 4.07 4.07 0 002.65.71h31.08a4 4 0 002.68-.71 2.44 2.44 0 00.83-1.94 2.64 2.64 0 00-.58-1.75 4.6 4.6 0 00-2.15-1.14l-4.36-.86a4.71 4.71 0 01-2.48-1.4 3.72 3.72 0 01-.82-2.47V67.28l15.21-14.78 26 40.09a5.57 5.57 0 011.21 3.15c-.07.76-.66 1.29-1.76 1.57l-4.58.79a3.77 3.77 0 00-2 1 2.49 2.49 0 00-.68 1.78 2.35 2.35 0 00.9 1.94 4.48 4.48 0 002.82.71h31.7a4.68 4.68 0 002.82-.71 2.21 2.21 0 001-1.86 2.58 2.58 0 00-.82-1.94 8.24 8.24 0 00-3.4-1.42M897.83 4a4.08 4.08 0 00-2.61-.72h-25.49a4.12 4.12 0 00-2.58.72 2.29 2.29 0 00-.93 1.93 2.47 2.47 0 00.71 1.8A6.13 6.13 0 00869.65 9l3.94.65a7.25 7.25 0 014.16 2 6.69 6.69 0 011.43 4.12l2.51 45.61q.21 2.87.35 6.16c.1 2.19.19 4.91.29 8.16a22.13 22.13 0 01-2.9 12.57 20.81 20.81 0 01-9.2 8.09 33.85 33.85 0 01-14.47 2.83q-12.32 0-19.29-6.16t-6.63-18.55c0-2.38.12-5 .21-7.8s.24-6 .44-9.45l2.36-43.11A4.54 4.54 0 01834 11a6.38 6.38 0 013.33-1.43l4-.72a5.47 5.47 0 002.69-1.07 2.47 2.47 0 00.75-1.87 2.34 2.34 0 00-.9-1.93 4.1 4.1 0 00-2.61-.72h-33.83a4.24 4.24 0 00-2.65.72 2.31 2.31 0 00-.93 1.93q0 2.29 3.51 3l3.94.65a7.15 7.15 0 013.7 1.54 3.55 3.55 0 011 3.08l-2.34 43.32q-.15 3.64-.36 7.13c-.14 2.31-.26 4.45-.36 6.4s-.16 3.59-.21 4.87A27 27 0 00817 91.76q4.44 6.78 13.36 10.49T852.4 106q12.45 0 20.76-3.91a27.55 27.55 0 0012.39-10.73 28 28 0 003.79-15.65q-.14-3.72-.32-7.16t-.39-7l-2.58-45.4a6.38 6.38 0 011-4.22c.79-1.1 2.3-1.89 4.55-2.37l3.69-.56A5.77 5.77 0 00898 7.81a2.48 2.48 0 00.76-1.87 2.34 2.34 0 00-.9-1.93M1031 97.89a11.53 11.53 0 01-4.3-1.83 12.12 12.12 0 01-2.87-3.19l-19.05-29.56a33.49 33.49 0 008.22-3.91 26.4 26.4 0 008.73-9.38 25.8 25.8 0 003.08-12.64 29.28 29.28 0 00-5.54-17.58q-5.55-7.69-16.22-12.1t-26-4.41h-32.71a4.4 4.4 0 00-2.72.68 2.35 2.35 0 00-.86 2c0 1.44.93 2.41 2.79 2.94l4.66.86a5.4 5.4 0 012.65 1.39 3.47 3.47 0 01.92 2.48v79.59a3.45 3.45 0 01-.92 2.47 5.41 5.41 0 01-2.65 1.4l-4.66.86c-1.86.52-2.79 1.5-2.79 2.93a2.37 2.37 0 00.86 1.94 4.2 4.2 0 002.72.71h33q3.51 0 3.51-2.65a2.69 2.69 0 00-.57-1.75 4.69 4.69 0 00-2.15-1.14l-6.37-.86a4.66 4.66 0 01-2.4-1.4 3.72 3.72 0 01-.82-2.47V63.83l.82.29a47.1 47.1 0 007.77 1.88 57.88 57.88 0 008.74.65c1 0 2-.06 3-.14l16.83 27.29a4.29 4.29 0 01.87 2.8c-.15.67-.77 1.17-1.87 1.5l-2.64.58a4 4 0 00-1.69.89 1.8 1.8 0 00-.54 1.32q0 2.65 3.59 2.65h27.92a4.52 4.52 0 002.79-.71 2.32 2.32 0 00.93-1.94 2.22 2.22 0 00-.78-1.75 8.44 8.44 0 00-3.29-1.25m-47.77-37.24a48.31 48.31 0 01-7.45-.57 38.3 38.3 0 01-6.77-1.65l-.5-.19V8.81h8a34.24 34.24 0 0116.36 3.69 26.37 26.37 0 0110.68 10.16 29 29 0 013.75 14.79q0 11.25-6.41 17.22t-17.72 6M1133.13 8q-10.56-4.65-25.45-4.66h-32.16a4.23 4.23 0 00-2.64.68 2.35 2.35 0 00-.86 2c0 1.44.9 2.41 2.72 2.94l4.65.86a5.17 5.17 0 012.68 1.39 3.5 3.5 0 01.9 2.48v79.54a3.48 3.48 0 01-.9 2.47 5.18 5.18 0 01-2.68 1.4l-4.65.86c-1.82.52-2.72 1.5-2.72 2.93a2.37 2.37 0 00.86 1.94 4 4 0 002.64.71H1110a4 4 0 002.68-.71 2.43 2.43 0 00.82-1.94 2.77 2.77 0 00-.68-2 3.68 3.68 0 00-2.25-.93l-7.23-.86a4.24 4.24 0 01-2.68-1.33 3.74 3.74 0 01-.9-2.54V66.6c1.24.42 2.51.81 3.86 1.14a59.13 59.13 0 0014 1.57 48.21 48.21 0 0019.65-3.72 30.18 30.18 0 0013-10.45 27.42 27.42 0 004.62-15.9 31.72 31.72 0 00-5.63-18.55q-5.56-8.08-16.13-12.69m2 44a20.63 20.63 0 01-8.67 8.37 27.5 27.5 0 01-12.85 2.87 45.3 45.3 0 01-7.48-.61 38.28 38.28 0 01-6.41-1.61V9.1h7.51a34.6 34.6 0 0116.55 3.72 26.17 26.17 0 0110.7 10.38 31.18 31.18 0 013.76 15.61 26.46 26.46 0 01-3.1 13.19M1224.61 11.13a5.35 5.35 0 012.57-1.39l4.73-.86c1.81-.53 2.72-1.5 2.72-2.94a2.39 2.39 0 00-.83-2 4.23 4.23 0 00-2.68-.68h-31.65a4.4 4.4 0 00-2.72.68 2.38 2.38 0 00-.86 2c0 1.44.93 2.41 2.79 2.94l4.66.86a5.4 5.4 0 012.65 1.39 3.44 3.44 0 01.93 2.48v79.62a3.41 3.41 0 01-.93 2.47 5.41 5.41 0 01-2.65 1.4l-4.66.86c-1.86.52-2.79 1.5-2.79 2.93a2.4 2.4 0 00.86 1.94 4.26 4.26 0 002.72.71h31.65a4.09 4.09 0 002.68-.71 2.41 2.41 0 00.83-1.94c0-1.43-.91-2.41-2.72-2.93l-4.73-.86a5.36 5.36 0 01-2.57-1.4 3.38 3.38 0 01-.94-2.47V13.61a3.4 3.4 0 01.94-2.48M1367.6 97.82a7.35 7.35 0 01-3.86-2 11.61 11.61 0 01-2.3-4.4l-26.56-78.32a4.68 4.68 0 01-.25-3c.26-.6 1.09-1 2.47-1.32a6 6 0 002.65-1.15 2.38 2.38 0 00.79-1.86 2.19 2.19 0 00-.9-1.83 4.73 4.73 0 00-2.83-.68h-29.72a4.74 4.74 0 00-2.79.68 2.23 2.23 0 00-.93 1.9 2.27 2.27 0 00.79 1.72 7.19 7.19 0 002.84 1.32c1.72.43 2.74 1 3 1.75s.18 2-.4 3.69l-25.2 75.12a22.46 22.46 0 01-2.26 5.44 6.79 6.79 0 01-3.12 2.36l-2.72.93a5.94 5.94 0 00-2.11 1.26 2.23 2.23 0 00-.54 1.54 2.27 2.27 0 00.9 1.86 4.43 4.43 0 002.76.71h22.19a4.44 4.44 0 002.8-.71 2.39 2.39 0 00.85-1.94 2 2 0 00-.67-1.64 6 6 0 00-2.12-1l-4.8-.86a9.12 9.12 0 01-3.18-1.8 3.55 3.55 0 01-1-2.68 14.18 14.18 0 01.86-4.26l6.28-18.83h38.16l7.4 22.12a13.07 13.07 0 01.83 3.83c0 .79-.66 1.33-1.9 1.62l-5.08.78a5.36 5.36 0 00-2.12 1.08 2.16 2.16 0 00-.68 1.64 2.35 2.35 0 00.9 1.94 4.41 4.41 0 002.76.71h28.5a4.59 4.59 0 002.79-.71 2.32 2.32 0 00.93-1.94 2.38 2.38 0 00-.68-1.75 7.1 7.1 0 00-2.69-1.32m-67.07-34.16l17-51 17 51zM1471.36 5a6.67 6.67 0 00-1.39-2.9 2.77 2.77 0 00-2-.82 2.45 2.45 0 00-2.51 1.54c-.43 1-.82 2-1.18 3a2.07 2.07 0 01-2.11 1.51 9.15 9.15 0 01-4.26-1.51 43.25 43.25 0 00-6.91-3 34.1 34.1 0 00-11-1.5 36.45 36.45 0 00-16.44 3.51 26.78 26.78 0 00-11 9.77 27.14 27.14 0 00-3.93 14.72A30.25 30.25 0 001411.5 43a28.48 28.48 0 009.38 10.53 66.77 66.77 0 0017.19 8.23q10.74 3.66 16.29 7.13c3.69 2.32 6.22 4.71 7.55 7.2a16.76 16.76 0 012 8.09 15.25 15.25 0 01-4.59 11.35c-3 2.89-7.19 4.33-12.53 4.33a29.64 29.64 0 01-11-2.11 30.45 30.45 0 01-10.14-6.77 45 45 0 01-8.55-12.32 4.64 4.64 0 00-1.83-2.11 3.23 3.23 0 00-2.47-.11 3.6 3.6 0 00-1.86 1.47 3 3 0 00-.29 2.26l5.3 22.55a4.8 4.8 0 001.11 2.4 2.64 2.64 0 002 .76 2.31 2.31 0 001.93-.94 10.82 10.82 0 001.29-2.18 11.1 11.1 0 011.29-2.18 2.31 2.31 0 011.93-.93 10.4 10.4 0 014 1.53 49 49 0 007.38 3.12 33.19 33.19 0 0010.84 1.58q9.74 0 16.51-3.62a25.43 25.43 0 0013.93-23 27.38 27.38 0 00-2.72-12.71 27.93 27.93 0 00-9.31-10.1 78.73 78.73 0 00-17.62-8.63 77.8 77.8 0 01-15.61-7.44q-5.45-3.66-7.52-7.56a17.54 17.54 0 01-2.08-8.34q0-7.67 4.91-12.35t13.07-4.69a29.32 29.32 0 0111.17 2.22 31.4 31.4 0 0110.42 7.27 51.78 51.78 0 019.2 13.71 4.2 4.2 0 001.79 2 3.29 3.29 0 004.37-1.62 3.58 3.58 0 00.07-2.72zM1599.68 75.15a2.33 2.33 0 00-1.93-1.25 3.53 3.53 0 00-2.37.22 3.44 3.44 0 00-1.57 1.93l-2.22 6a56.88 56.88 0 01-3.76 8 16.57 16.57 0 01-4 4.76 12.2 12.2 0 01-5 2.29 31 31 0 01-6.55.61h-33.07l56.64-86.57a15.71 15.71 0 001.39-2.61 5.88 5.88 0 00.47-2.12 2.84 2.84 0 00-1-2.22 4.27 4.27 0 00-2.9-.86h-52.63a6.93 6.93 0 01-3.55-.82c-.92-.55-1.78-1.1-2.57-1.65a4.44 4.44 0 00-2.54-.82 3.89 3.89 0 00-2.87 1.07 7.26 7.26 0 00-1.65 3.4l-4.29 20.27a4.22 4.22 0 00.32 3 2.81 2.81 0 002.11 1.32 3.72 3.72 0 002.4-.35 4.6 4.6 0 001.9-2.22l2.08-5.59a23.74 23.74 0 013.89-7 12.85 12.85 0 015-3.65 17 17 0 016.31-1.11h30.42L1521.27 96a14.5 14.5 0 00-1.28 2.43 5.37 5.37 0 00-.44 2.08 2.75 2.75 0 00.94 2.18 4.33 4.33 0 002.93.82h58.22a8.84 8.84 0 013.72.65c.91.43 1.73.86 2.47 1.29a4.69 4.69 0 002.4.64 3.73 3.73 0 002.9-1.07 7.23 7.23 0 001.47-3.15l5.3-24.14a4.25 4.25 0 00-.22-2.61"/><path class="cls-2" d="M272.82 182.59h-27.29v19.87h26.49v7.02h-26.49v25.99h27.29v7.02h-34.71v-66.92h34.71v7.02zM306.74 200.85l12.44 28.1 12.44-28.1h8.03l-20.47 44.35-20.47-44.35h8.03zM404.27 231.86a25.19 25.19 0 01-5.13 6.72 20.19 20.19 0 01-13.84 5.11c-10 0-20.57-6.32-20.57-21.77 0-12.44 7.63-22.07 20.17-22.07 8.13 0 13.24 4 15.75 7.62s4.12 10.14 3.91 15.66h-32.4c.1 8.62 6 14.14 13.24 14.14a12.65 12.65 0 008.53-3 16.54 16.54 0 004.31-5.72zm-7.13-14.75c-1.21-6.52-6.12-10.84-12.24-10.84s-11.14 4.62-12.24 10.84zM435.68 200.85h7.22v4.52c.7-1.11 3.81-5.52 9.43-5.52a15.3 15.3 0 016.42 1.7l-3.42 6.53a7.36 7.36 0 00-4.21-1.41 7 7 0 00-5.81 2.61c-1.21 1.61-2.41 4.41-2.41 11.24v22h-7.22zM501.69 238.58l-19.16-37.73h8.22l14.76 29.8 13.54-29.8h8.03l-30.6 64.71h-8.03l13.24-26.98zM586.68 169.35h7.22v73.14h-7.22v-5.82a17.56 17.56 0 01-14.25 7c-10.53 0-20.27-7.42-20.27-22.07 0-14.35 9.63-21.77 20.27-21.77a17.23 17.23 0 0114.25 6.92zm-27.09 52.27c0 8.93 5 15.65 13.64 15.65 8.83 0 13.85-7.32 13.85-15.55 0-10.73-7.43-15.45-13.85-15.45-7.12 0-13.64 5.22-13.64 15.35M659.52 200.85h7.22v41.64h-7.22v-5.82a17.56 17.56 0 01-14.24 7c-10.54 0-20.28-7.42-20.28-22.07 0-14.35 9.64-21.77 20.28-21.77a17.21 17.21 0 0114.24 6.92zm-27.09 20.77c0 8.93 5 15.65 13.64 15.65 8.84 0 13.85-7.32 13.85-15.55 0-10.73-7.43-15.45-13.85-15.45-7.12 0-13.64 5.22-13.64 15.35M713.6 238.58l-19.16-37.73h8.23l14.74 29.8 13.55-29.8h8.02l-30.6 64.71h-8.02l13.24-26.98zM822.67 175.57c4.51 0 11.24.3 16.25 3.71 3.91 2.61 7.33 7.73 7.33 14.85 0 10.24-6.73 17.76-16.86 18.46l21.27 29.9h-9l-20.37-29.3h-1.9v29.3h-7.43v-66.92zm-3.31 31h4.72c9.22 0 14.74-4.41 14.74-12.24 0-3.71-1.1-7.42-5.32-9.83-3-1.7-6.42-1.91-9.63-1.91h-4.51zM915.48 231.86a25.15 25.15 0 01-5.12 6.72 20.21 20.21 0 01-13.84 5.11c-10 0-20.57-6.32-20.57-21.77 0-12.44 7.63-22.07 20.17-22.07 8.12 0 13.24 4 15.74 7.62s4.12 10.14 3.92 15.66h-32.41c.1 8.62 6 14.14 13.25 14.14a12.69 12.69 0 008.53-3 16.66 16.66 0 004.31-5.72zm-7.12-14.75c-1.21-6.52-6.13-10.84-12.24-10.84s-11.14 4.62-12.25 10.84zM964 210.48a6.39 6.39 0 00-5.82-4.21c-2.6 0-5 1.51-5 4.72 0 3 2 3.91 6.73 5.91 6 2.51 8.83 4.42 10.43 6.43a9.82 9.82 0 012.21 6.72c0 8.73-6.32 13.64-14.35 13.64a14.88 14.88 0 01-14.54-10.63l6.22-2.61c.8 2.21 3.21 6.82 8.43 6.82a6.45 6.45 0 006.81-6.62c0-3.91-2.81-5.22-6.71-6.92-5-2.21-8.23-3.81-10.14-6.12a9.08 9.08 0 01-1.9-6.12c0-7.32 5.11-11.64 12.13-11.64 2.21 0 8.13.4 11.44 7.53zM1005.88 180a5.12 5.12 0 11-5.11 5.12 5.14 5.14 0 015.11-5.12m3.62 62.51h-7.22v-41.66h7.22zM1043.21 169.35h7.22v73.14h-7.22zM1087.76 180a5.12 5.12 0 11-5.12 5.12 5.14 5.14 0 015.12-5.12m3.61 62.51h-7.22v-41.66h7.22zM1162 231.86a25.19 25.19 0 01-5.13 6.72 20.19 20.19 0 01-13.84 5.11c-10 0-20.57-6.32-20.57-21.77 0-12.44 7.63-22.07 20.17-22.07 8.13 0 13.24 4 15.75 7.62s4.12 10.14 3.91 15.66h-32.4c.1 8.62 6 14.14 13.24 14.14a12.65 12.65 0 008.53-3 16.54 16.54 0 004.31-5.72zm-7.13-14.75c-1.21-6.52-6.12-10.84-12.24-10.84s-11.14 4.62-12.24 10.84zM1193.42 200.85h7.22v4.82a14.65 14.65 0 0111.93-5.82c4.92 0 9.44 2 11.94 5.72 2.11 3.11 2.42 6.52 2.42 11.14v25.78h-7.23V216.9c0-2.5-.2-5.41-1.9-7.62a8.18 8.18 0 00-6.83-3 9.09 9.09 0 00-7.32 3.21c-2.81 3.31-3 8.23-3 11.24v21.77h-7.22zM1293.24 212.49a16.79 16.79 0 00-13-6.22c-7.72 0-14.74 5.42-14.74 15.55s7.22 15.45 14.64 15.45a17.73 17.73 0 0013.45-6.52v8.63a22.25 22.25 0 01-13.25 4.31c-12.94 0-22.27-9.23-22.27-21.77 0-12.74 9.43-22.07 22.27-22.07a22.07 22.07 0 0112.94 4zM1361.57 231.86a24.9 24.9 0 01-5.11 6.72 20.21 20.21 0 01-13.85 5.11c-10 0-20.57-6.32-20.57-21.77 0-12.44 7.63-22.07 20.17-22.07 8.13 0 13.24 4 15.75 7.62s4.11 10.14 3.91 15.66h-32.4c.1 8.62 6 14.14 13.24 14.14a12.65 12.65 0 008.53-3 16.42 16.42 0 004.31-5.72zm-7.12-14.75c-1.2-6.52-6.12-10.84-12.24-10.84s-11.13 4.62-12.24 10.84z"/></g></g></svg></a>
+   <p>Joga, oddech, mindfulness, coaching i corporate wellbeing. Wrocław i online.</p>
+  </div>
+  <div>
+   <h4>Oferta</h4>
+   <ul><li><a href="#terminy">Wyjazdy i warsztaty</a></li><li><a href="#sciezki">Joga we Wrocławiu</a></li><li><a href="#sciezki">Kursy online</a></li><li><a href="#sciezki">Coaching</a></li><li><a href="#sciezki">Dla firm</a></li></ul>
+  </div>
+  <div>
+   <h4>Kontakt</h4>
+   <ul><li><a href="tel:+48502192755">502 192 755</a></li><li><a href="mailto:kontakt@piotrkurpiasz.com">kontakt@piotrkurpiasz.com</a></li><li><a href="https://www.facebook.com/PiotrKurpiaszEverydayResilience/" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/piotrkurpiasz/" rel="noopener">Instagram</a> · <a href="https://pl.linkedin.com/in/piotr-kurpiasz-15370071" rel="noopener">LinkedIn</a></li></ul>
+  </div>
+  <div class="dol"><span>© <span id="rok">2026</span> Piotr Kurpiasz · NIP 8652317402</span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=piotrkurpiasz.com&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a></div>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var top=document.getElementById('top');
+ function s(){top.classList.toggle('solid',scrollY>40)}s();addEventListener('scroll',s,{passive:true});
+ document.getElementById('rok').textContent=new Date().getFullYear();
+ var p=document.getElementById('panel'),b=document.querySelector('.burger');
+ function m(o){p.classList.toggle('otw',o);p.setAttribute('aria-hidden',!o);b.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
+ b.onclick=function(){m(true)};p.querySelector('.zamknij').onclick=function(){m(false)};
+ p.querySelectorAll('nav a,.btn').forEach(function(a){a.addEventListener('click',function(){m(false)})});
+ function drag(el){var d=false,x=0,l=0,mv=false;
+  el.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;d=true;mv=false;x=e.clientX;l=el.scrollLeft;el.classList.add('ciag')});
+  addEventListener('pointermove',function(e){if(!d)return;var dx=e.clientX-x;if(Math.abs(dx)>4)mv=true;el.scrollLeft=l-dx});
+  addEventListener('pointerup',function(){if(!d)return;d=false;el.classList.remove('ciag')});
+  el.addEventListener('click',function(e){if(mv){e.preventDefault();e.stopPropagation()}},true);
+  el.addEventListener('dragstart',function(e){e.preventDefault()})}
+ var t=document.getElementById('tor');drag(t);drag(document.getElementById('gal'));
+ document.querySelectorAll('.strzalki button').forEach(function(x){x.onclick=function(){var c=t.querySelector('.op');t.scrollBy({left:(c.offsetWidth+24)*x.dataset.k,behavior:'smooth'})}});
+})();
+</script>
+</body>
+</html>
